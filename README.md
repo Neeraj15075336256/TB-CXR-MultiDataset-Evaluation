@@ -2,7 +2,7 @@
 
 Code and results for **"A Multi-Dataset Comparative Evaluation of Deep Learning Architectures for Tuberculosis-Labelled Chest X-ray Classification"** (Choudhary N., Kulkarni S.A.; Department of Computer Engineering and Technology, Dr. Vishwanath Karad MIT-World Peace University, Pune, India). Corresponding author: neeraj.choudhary@mitwpu.edu.in. ORCID: https://orcid.org/0009-0008-9470-0281
 
-Labels are **dataset-defined** (TB-labelled / non-TB-labelled). They do not establish microbiologically confirmed tuberculosis. This is research code, not a clinical tool.
+Labels are **dataset-defined** (TB-labelled / non-TB-labelled). This study did not independently verify microbiological confirmation of tuberculosis. This is research code, not a clinical tool.
 
 ## Experiments
 
@@ -40,8 +40,17 @@ Software: Python 3.13.16, PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130 and a T
 - DA and DB labels and train/test membership come from file-name tokens that are not verified against source documentation; the DB copy was incomplete (122 of 150 files).
 - Splits are random at image level; patient identifiers were unavailable, and intervals are not patient-clustered.
 - V4 test subsets share sources with training data and are not independent external cohorts.
+- The V4 TBX11K held-out set is not the official TBX11K test set.
 - V4 per-image predictions and the V4 split manifest were not part of the files archived when this repository was prepared; add them with `scripts/collect_v4_outputs.py`.
 - Model checkpoints are not in the repository (large files); they can be attached to the release.
+
+## Dataset references
+
+- **TBX11K:** Liu, Y., Wu, Y.-H., Zhang, S.-C., Liu, L., Wu, M., & Cheng, M.-M. (2024). Revisiting Computer-Aided Tuberculosis Diagnosis. *IEEE TPAMI*, 46(4), 2316–2332. https://doi.org/10.1109/TPAMI.2023.3330825
+- **TBX11K (conference version):** Liu, Y., Wu, Y.-H., Ban, Y., Wang, H., & Cheng, M.-M. (2020). Rethinking Computer-aided Tuberculosis Diagnosis. *CVPR*, 2646–2655.
+- **DA and DB:** Chauhan, A., Chauhan, D., & Rout, C. (2014). Role of Gist and PHOG Features in Computer-Aided Diagnosis of Tuberculosis without Segmentation. *PLOS ONE*, 9(11), e112980. https://doi.org/10.1371/journal.pone.0112980
+
+Terms of use for all datasets are in `DATA_ACCESS.md`.
 
 ## Citation
 
