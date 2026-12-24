@@ -1,0 +1,818 @@
+{
+  "mobilenetv3_seed17": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/mobilenetv3_final_seed17_best.pt",
+    "best_epoch": 10,
+    "best_validation_loss": 0.22647858411073685,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6556683659553528,
+        "val_loss": 0.6357403248548508,
+        "val_auroc": 0.8502415458937198
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.577604478597641,
+        "val_loss": 0.573627732694149,
+        "val_auroc": 0.9227053140096618
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4711871534585953,
+        "val_loss": 0.459067702293396,
+        "val_auroc": 0.9516908212560385
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.39644980132579805,
+        "val_loss": 0.34810294210910797,
+        "val_auroc": 0.9581320450885669
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.3225610315799713,
+        "val_loss": 0.2971358709037304,
+        "val_auroc": 0.9581320450885669
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.254624730348587,
+        "val_loss": 0.33583294320851564,
+        "val_auroc": 0.9597423510466988
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.18421042934060097,
+        "val_loss": 0.28346450673416257,
+        "val_auroc": 0.961352657004831
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.12075862884521485,
+        "val_loss": 0.24342940794304013,
+        "val_auroc": 0.9565217391304348
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.10634328052401543,
+        "val_loss": 0.2499996309634298,
+        "val_auroc": 0.9549114331723028
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.10453971438109874,
+        "val_loss": 0.22647858411073685,
+        "val_auroc": 0.9500805152979067
+      }
+    ],
+    "seed": 17,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "mobilenetv3_seed42": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/mobilenetv3_final_seed42_best.pt",
+    "best_epoch": 8,
+    "best_validation_loss": 0.2919705561362207,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6646787405014039,
+        "val_loss": 0.6149156540632248,
+        "val_auroc": 0.8003220611916263
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5709324479103088,
+        "val_loss": 0.5808548480272293,
+        "val_auroc": 0.8743961352657005
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4440390348434448,
+        "val_loss": 0.4945407584309578,
+        "val_auroc": 0.9017713365539453
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.36851836144924166,
+        "val_loss": 0.39825716614723206,
+        "val_auroc": 0.9130434782608695
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.28782931715250015,
+        "val_loss": 0.3487531505525112,
+        "val_auroc": 0.9114331723027375
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.2764286480844021,
+        "val_loss": 0.3316701240837574,
+        "val_auroc": 0.9017713365539451
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.22597758024930953,
+        "val_loss": 0.33761667273938656,
+        "val_auroc": 0.8840579710144928
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.18794667348265648,
+        "val_loss": 0.2919705561362207,
+        "val_auroc": 0.9066022544283413
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.1505256351083517,
+        "val_loss": 0.29249100550077856,
+        "val_auroc": 0.8904991948470209
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.122346555814147,
+        "val_loss": 0.3921737936325371,
+        "val_auroc": 0.8486312399355878
+      }
+    ],
+    "seed": 42,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "mobilenetv3_seed2026": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/mobilenetv3_final_seed2026_best.pt",
+    "best_epoch": 6,
+    "best_validation_loss": 0.2908583004027605,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6585948050022126,
+        "val_loss": 0.6470410227775574,
+        "val_auroc": 0.7987117552334944
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5647250652313233,
+        "val_loss": 0.5916181057691574,
+        "val_auroc": 0.8872785829307568
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.43307213485240936,
+        "val_loss": 0.4786197766661644,
+        "val_auroc": 0.9098228663446054
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.38180396109819414,
+        "val_loss": 0.3666338436305523,
+        "val_auroc": 0.9210950080515298
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.2501980185508728,
+        "val_loss": 0.3321123942732811,
+        "val_auroc": 0.9259259259259259
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.2692972607910633,
+        "val_loss": 0.2908583004027605,
+        "val_auroc": 0.9259259259259259
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.20744208469986916,
+        "val_loss": 0.29963564686477184,
+        "val_auroc": 0.9210950080515298
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.13906160295009612,
+        "val_loss": 0.31462259218096733,
+        "val_auroc": 0.8985507246376812
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.14887288808822632,
+        "val_loss": 0.501196026802063,
+        "val_auroc": 0.8872785829307568
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.12830458022654057,
+        "val_loss": 0.3177808038890362,
+        "val_auroc": 0.9049919484702094
+      }
+    ],
+    "seed": 2026,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "efficientnet_b0_seed17": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/efficientnet_b0_final_seed17_best.pt",
+    "best_epoch": 6,
+    "best_validation_loss": 0.23441903851926327,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6409817576408386,
+        "val_loss": 0.6153963357210159,
+        "val_auroc": 0.8309178743961352
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.48879595696926115,
+        "val_loss": 0.434587799012661,
+        "val_auroc": 0.9066022544283414
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.3384981080889702,
+        "val_loss": 0.3148948401212692,
+        "val_auroc": 0.9597423510466989
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.23143118917942046,
+        "val_loss": 0.32133839651942253,
+        "val_auroc": 0.9307568438003221
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.0928369976580143,
+        "val_loss": 0.24233781918883324,
+        "val_auroc": 0.9468599033816426
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.06527915392071008,
+        "val_loss": 0.23441903851926327,
+        "val_auroc": 0.9484702093397746
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.04485453125089407,
+        "val_loss": 0.36492166901007295,
+        "val_auroc": 0.92914653784219
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.09096314506605267,
+        "val_loss": 0.34944027150049806,
+        "val_auroc": 0.9194847020933977
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.09212486874312162,
+        "val_loss": 0.37647717725485563,
+        "val_auroc": 0.9243156199677939
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.05511388615705073,
+        "val_loss": 0.4178379257209599,
+        "val_auroc": 0.9146537842190016
+      }
+    ],
+    "seed": 17,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "efficientnet_b0_seed42": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/efficientnet_b0_final_seed42_best.pt",
+    "best_epoch": 4,
+    "best_validation_loss": 0.2411317084915936,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6382149457931519,
+        "val_loss": 0.5901999548077583,
+        "val_auroc": 0.9033816425120772
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5160380303859711,
+        "val_loss": 0.39422139525413513,
+        "val_auroc": 0.9565217391304348
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.3476400598883629,
+        "val_loss": 0.304080031812191,
+        "val_auroc": 0.962962962962963
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.2421415701508522,
+        "val_loss": 0.2411317084915936,
+        "val_auroc": 0.9500805152979066
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.14513769075274469,
+        "val_loss": 0.2605034704320133,
+        "val_auroc": 0.9323671497584541
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.09729540050029754,
+        "val_loss": 0.26082128065172583,
+        "val_auroc": 0.9371980676328502
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.088961629755795,
+        "val_loss": 0.2603362067020498,
+        "val_auroc": 0.9549114331723028
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.05665007038041949,
+        "val_loss": 0.49149931292049587,
+        "val_auroc": 0.9049919484702094
+      }
+    ],
+    "seed": 42,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "efficientnet_b0_seed2026": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/efficientnet_b0_final_seed2026_best.pt",
+    "best_epoch": 5,
+    "best_validation_loss": 0.21070905495435,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6552146434783935,
+        "val_loss": 0.6359812021255493,
+        "val_auroc": 0.8325281803542672
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5209307610988617,
+        "val_loss": 0.48144351691007614,
+        "val_auroc": 0.9194847020933977
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.35307042896747587,
+        "val_loss": 0.34489972703158855,
+        "val_auroc": 0.9484702093397746
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.213478697091341,
+        "val_loss": 0.22779518365859985,
+        "val_auroc": 0.9774557165861514
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.1800374623388052,
+        "val_loss": 0.21070905495435,
+        "val_auroc": 0.9597423510466989
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.06226966697722673,
+        "val_loss": 0.3821756652905606,
+        "val_auroc": 0.9339774557165862
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.10183369219303132,
+        "val_loss": 0.33239046699600294,
+        "val_auroc": 0.9565217391304348
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.08531904025003315,
+        "val_loss": 0.2276609195396304,
+        "val_auroc": 0.9581320450885669
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.0331807448528707,
+        "val_loss": 0.2723588466178626,
+        "val_auroc": 0.9484702093397746
+      }
+    ],
+    "seed": 2026,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "densenet121_seed17": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/densenet121_final_seed17_best.pt",
+    "best_epoch": 6,
+    "best_validation_loss": 0.2099169633584097,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.5882645964622497,
+        "val_loss": 0.4444105178117752,
+        "val_auroc": 0.9371980676328503
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.3937616854906082,
+        "val_loss": 0.2846207842230797,
+        "val_auroc": 0.9549114331723028
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.27050928920507433,
+        "val_loss": 0.25653228361625224,
+        "val_auroc": 0.932367149758454
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.13946441039443017,
+        "val_loss": 0.6164485856425017,
+        "val_auroc": 0.962962962962963
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.1359394259750843,
+        "val_loss": 0.243566251010634,
+        "val_auroc": 0.9468599033816425
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.06688032764941454,
+        "val_loss": 0.2099169633584097,
+        "val_auroc": 0.9726247987117552
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.13086288534104823,
+        "val_loss": 0.6090359957306646,
+        "val_auroc": 0.9533011272141707
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.09621799201704562,
+        "val_loss": 0.26559065806213766,
+        "val_auroc": 0.9758454106280193
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.07750476589426399,
+        "val_loss": 0.3787606372497976,
+        "val_auroc": 0.9581320450885669
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.037357280822470786,
+        "val_loss": 0.4950908569153398,
+        "val_auroc": 0.9339774557165861
+      }
+    ],
+    "seed": 17,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "densenet121_seed42": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/densenet121_final_seed42_best.pt",
+    "best_epoch": 5,
+    "best_validation_loss": 0.1848703238647431,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.5707427144050599,
+        "val_loss": 0.4040404073894024,
+        "val_auroc": 0.9259259259259259
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.38631511926651,
+        "val_loss": 0.2753926105797291,
+        "val_auroc": 0.9533011272141707
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.22510516047477722,
+        "val_loss": 0.20069712307304144,
+        "val_auroc": 0.9533011272141707
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.1815380223095417,
+        "val_loss": 0.2296984251588583,
+        "val_auroc": 0.9420289855072465
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.13669438734650613,
+        "val_loss": 0.1848703238647431,
+        "val_auroc": 0.9677938808373591
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.03333880044519901,
+        "val_loss": 0.1999299734015949,
+        "val_auroc": 0.9694041867954911
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.033724069222807886,
+        "val_loss": 0.24256720335688442,
+        "val_auroc": 0.9661835748792271
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.06398988752625882,
+        "val_loss": 0.30061389203183353,
+        "val_auroc": 0.9243156199677939
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.05535006995778531,
+        "val_loss": 0.4026928521343507,
+        "val_auroc": 0.8985507246376812
+      }
+    ],
+    "seed": 42,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "densenet121_seed2026": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/densenet121_final_seed2026_best.pt",
+    "best_epoch": 4,
+    "best_validation_loss": 0.20170863822568208,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.5940686047077179,
+        "val_loss": 0.5826048403978348,
+        "val_auroc": 0.9178743961352657
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.3921431303024292,
+        "val_loss": 0.3258557077497244,
+        "val_auroc": 0.9500805152979066
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.2727638050913811,
+        "val_loss": 0.20352720515802503,
+        "val_auroc": 0.9597423510466989
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.1627849020063877,
+        "val_loss": 0.20170863822568208,
+        "val_auroc": 0.9677938808373592
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.11025116890668869,
+        "val_loss": 0.2728841147618368,
+        "val_auroc": 0.9500805152979066
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.08717619571834803,
+        "val_loss": 0.40363860968500376,
+        "val_auroc": 0.890499194847021
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.07177784503437579,
+        "val_loss": 0.4515659777680412,
+        "val_auroc": 0.9130434782608696
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.06382809937931597,
+        "val_loss": 0.3913554621685762,
+        "val_auroc": 0.9114331723027376
+      }
+    ],
+    "seed": 2026,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "cnn_transformer_seed17": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/cnn_transformer_final_seed17_best.pt",
+    "best_epoch": 6,
+    "best_validation_loss": 0.3401121851056814,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6699449181556701,
+        "val_loss": 0.5942057222127914,
+        "val_auroc": 0.9049919484702094
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5143628776073456,
+        "val_loss": 0.5935144275426865,
+        "val_auroc": 0.9323671497584541
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.3784983977675438,
+        "val_loss": 0.5706872045993805,
+        "val_auroc": 0.9339774557165861
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.29719261825084686,
+        "val_loss": 0.3696880601346493,
+        "val_auroc": 0.9162640901771336
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.2988260071724653,
+        "val_loss": 0.4566507935523987,
+        "val_auroc": 0.893719806763285
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.1866754859685898,
+        "val_loss": 0.3401121851056814,
+        "val_auroc": 0.8888888888888888
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.1479776158928871,
+        "val_loss": 0.3864747006446123,
+        "val_auroc": 0.8727858293075683
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.1420973688364029,
+        "val_loss": 0.5020925961434841,
+        "val_auroc": 0.8647342995169083
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.1489082384854555,
+        "val_loss": 0.4223293010145426,
+        "val_auroc": 0.8711755233494365
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.1060189826413989,
+        "val_loss": 1.0064817778766155,
+        "val_auroc": 0.8341384863123993
+      }
+    ],
+    "seed": 17,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "cnn_transformer_seed42": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/cnn_transformer_final_seed42_best.pt",
+    "best_epoch": 6,
+    "best_validation_loss": 0.32504089176654816,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6391592562198639,
+        "val_loss": 0.6849817335605621,
+        "val_auroc": 0.8695652173913044
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.4842624694108963,
+        "val_loss": 0.6443817876279354,
+        "val_auroc": 0.9162640901771337
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.3520396962761879,
+        "val_loss": 0.5207917019724846,
+        "val_auroc": 0.9404186795491143
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.31792899370193484,
+        "val_loss": 0.39738383516669273,
+        "val_auroc": 0.9468599033816425
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.21890387013554574,
+        "val_loss": 0.4378616977483034,
+        "val_auroc": 0.9259259259259259
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.15510381311178206,
+        "val_loss": 0.32504089176654816,
+        "val_auroc": 0.9114331723027376
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.23759581223130227,
+        "val_loss": 0.3328043660148978,
+        "val_auroc": 0.9066022544283414
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.14323142766952515,
+        "val_loss": 0.5487541630864143,
+        "val_auroc": 0.8711755233494364
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.14092904906719922,
+        "val_loss": 0.418226795271039,
+        "val_auroc": 0.8695652173913044
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.06613411344587802,
+        "val_loss": 0.5591981001198292,
+        "val_auroc": 0.8615136876006442
+      }
+    ],
+    "seed": 42,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  },
+  "cnn_transformer_seed2026": {
+    "checkpoint": "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/outputs/models/cnn_transformer_final_seed2026_best.pt",
+    "best_epoch": 8,
+    "best_validation_loss": 0.35787487076595426,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.6384652495384217,
+        "val_loss": 0.6856751441955566,
+        "val_auroc": 0.8003220611916264
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.45843922793865205,
+        "val_loss": 0.5877585560083389,
+        "val_auroc": 0.8615136876006442
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.3634500026702881,
+        "val_loss": 0.9059082344174385,
+        "val_auroc": 0.8582930756843801
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.3282261237502098,
+        "val_loss": 0.7249391973018646,
+        "val_auroc": 0.8695652173913043
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.2424902595579624,
+        "val_loss": 0.5622204914689064,
+        "val_auroc": 0.8695652173913043
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.1804563172161579,
+        "val_loss": 0.5698888711631298,
+        "val_auroc": 0.8647342995169082
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.13402916453778743,
+        "val_loss": 0.39710359647870064,
+        "val_auroc": 0.8904991948470209
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.17990773916244507,
+        "val_loss": 0.35787487076595426,
+        "val_auroc": 0.895330112721417
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.1575265720486641,
+        "val_loss": 0.4109739977866411,
+        "val_auroc": 0.8695652173913043
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.16717309467494487,
+        "val_loss": 0.41893810126930475,
+        "val_auroc": 0.8470209339774556
+      }
+    ],
+    "seed": 2026,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "selection": "minimum pooled validation BCE; validation only; fresh run-specific checkpoint"
+  }
+}

@@ -1,0 +1,5 @@
+Model,DA,DB,TBX11K
+CNN-Transformer,1,1,1
+DenseNet121,1,1,1
+EfficientNet-B0,1,1,1
+MobileNetV3,1,1,1

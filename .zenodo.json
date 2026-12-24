@@ -1,0 +1,12 @@
+{
+  "title": "TB-CXR-MultiDataset-Evaluation: code and results for tuberculosis-labelled chest X-ray classification (V3 and V4 experiments)",
+  "upload_type": "software",
+  "description": "Notebooks, per-image predictions, audit reports and result tables for two experiments (V3: Shenzhen training, tested on Shenzhen and Montgomery; V4: pooled TBX11K, DA and DB training, tested on held-out subsets) comparing MobileNetV3-Small, EfficientNet-B0, DenseNet121 and a CNN-transformer hybrid. No chest X-ray images are included. Labels are dataset-defined and do not establish microbiologically confirmed tuberculosis.",
+  "creators": [
+    {"name": "Choudhary, Neeraj", "affiliation": "Dr. Vishwanath Karad MIT-World Peace University, Pune, India", "orcid": "0009-0008-9470-0281"},
+    {"name": "Kulkarni, Sheetal Abhijit", "affiliation": "Dr. Vishwanath Karad MIT-World Peace University, Pune, India"}
+  ],
+  "license": "mit",
+  "keywords": ["tuberculosis", "chest X-ray", "deep learning", "dataset shift", "explainability", "reproducibility"],
+  "access_right": "open"
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "file": "outputs/POST_RUN_DIAGNOSTIC_REPORT.json",
+    "size_bytes": 4384278
+  },
+  {
+    "file": "outputs/figures/gradcam_CHNCXR_0108_0.png",
+    "size_bytes": 443644
+  },
+  {
+    "file": "outputs/figures/gradcam_CHNCXR_0138_0.png",
+    "size_bytes": 452518
+  },
+  {
+    "file": "outputs/figures/gradcam_CHNCXR_0102_0.png",
+    "size_bytes": 431228
+  },
+  {
+    "file": "outputs/figures/gradcam_CHNCXR_0118_0.png",
+    "size_bytes": 474528
+  },
+  {
+    "file": "outputs/figures/gradcam_CHNCXR_0002_0.png",
+    "size_bytes": 429945
+  },
+  {
+    "file": "outputs/figures/gradcam_CHNCXR_0062_0.png",
+    "size_bytes": 469621
+  },
+  {
+    "file": "outputs/figures/gradcam_CHNCXR_0012_0.png",
+    "size_bytes": 428603
+  },
+  {
+    "file": "outputs/figures/gradcam_CHNCXR_0067_0.png",
+    "size_bytes": 428523
+  },
+  {
+    "file": "outputs/predictions/mobilenetv3_seed42_Shenzhen_internal_test.csv",
+    "size_bytes": 5058
+  },
+  {
+    "file": "outputs/predictions/efficientnet_b0_seed2026_Montgomery_repeated_external.csv",
+    "size_bytes": 11929
+  },
+  {
+    "file": "outputs/predictions/densenet121_seed17_Montgomery_repeated_external.csv",
+    "size_bytes": 11928
+  },
+  {
+    "file": "outputs/predictions/cnn_transformer_seed2026_Montgomery_repeated_external.csv",
+    "size_bytes": 11917
+  },
+  {
+    "file": "outputs/predictions/mobilenetv3_seed17_Shenzhen_internal_test.csv",
+    "size_bytes": 5083
+  },
+  {
+    "file": "outputs/predictions/efficientnet_b0_seed17_Shenzhen_internal_test.csv",
+    "size_bytes": 5090
+  },
+  {
+    "file": "outputs/predictions/densenet121_seed17_Shenzhen_internal_test.csv",
+    "size_bytes": 5077
+  },
+  {
+    "file": "outputs/predictions/densenet121_seed42_Shenzhen_internal_test.csv",
+    "size_bytes": 5101
+  },
+  {
+    "file": "outputs/predictions/densenet121_seed42_Montgomery_repeated_external.csv",
+    "size_bytes": 11909
+  },
+  {
+    "file": "outputs/predictions/mobilenetv3_seed42_Montgomery_repeated_external.csv",
+    "size_bytes": 11948
+  },
+  {
+    "file": "outputs/predictions/efficientnet_b0_seed17_Montgomery_repeated_external.csv",
+    "size_bytes": 12010
+  },
+  {
+    "file": "outputs/predictions/classical_extra_trees_Montgomery_repeated_external.csv",
+    "size_bytes": 11735
+  },
+  {
+    "file": "outputs/predictions/cnn_transformer_seed17_Montgomery_repeated_external.csv",
+    "size_bytes": 11974
+  },
+  {
+    "file": "outputs/predictions/cnn_transformer_seed17_Shenzhen_internal_test.csv",
+    "size_bytes": 5061
+  },
+  {
+    "file": "outputs/predictions/classical_extra_trees_Shenzhen_internal_test.csv",
+    "size_bytes": 4895
+  },
+  {
+    "file": "outputs/predictions/efficientnet_b0_seed42_Montgomery_repeated_external.csv",
+    "size_bytes": 11997
+  },
+  {
+    "file": "outputs/predictions/densenet121_seed2026_Montgomery_repeated_external.csv",
+    "size_bytes": 11938
+  },
+  {
+    "file": "outputs/predictions/cnn_transformer_seed42_Shenzhen_internal_test.csv",
+    "size_bytes": 5072
+  },
+  {
+    "file": "outputs/predictions/efficientnet_b0_seed2026_Shenzhen_internal_test.csv",
+    "size_bytes": 5064
+  },
+  {
+    "file": "outputs/predictions/cnn_transformer_seed2026_Shenzhen_internal_test.csv",
+    "size_bytes": 5065
+  },
+  {
+    "file": "outputs/predictions/mobilenetv3_seed2026_Shenzhen_internal_test.csv",
+    "size_bytes": 5073
+  },
+  {
+    "file": "outputs/predictions/cnn_transformer_seed42_Montgomery_repeated_external.csv",
+    "size_bytes": 12056
+  },
+  {
+    "file": "outputs/predictions/mobilenetv3_seed2026_Montgomery_repeated_external.csv",
+    "size_bytes": 11989
+  },
+  {
+    "file": "outputs/predictions/densenet121_seed2026_Shenzhen_internal_test.csv",
+    "size_bytes": 5081
+  },
+  {
+    "file": "outputs/predictions/mobilenetv3_seed17_Montgomery_repeated_external.csv",
+    "size_bytes": 12004
+  },
+  {
+    "file": "outputs/predictions/efficientnet_b0_seed42_Shenzhen_internal_test.csv",
+    "size_bytes": 5065
+  },
+  {
+    "file": "outputs/models/mobilenetv3_final_seed17_best.pt",
+    "size_bytes": 4145043
+  },
+  {
+    "file": "outputs/models/mobilenetv3_final_seed42_best.pt",
+    "size_bytes": 4144915
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO2_seed17_best.pt",
+    "size_bytes": 4144473
+  },
+  {
+    "file": "outputs/models/cnn_transformer_final_seed17_best.pt",
+    "size_bytes": 5588027
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO3_seed17_best.pt",
+    "size_bytes": 4144473
+  },
+  {
+    "file": "outputs/models/densenet121_final_seed42_best.pt",
+    "size_bytes": 28963895
+  },
+  {
+    "file": "outputs/models/cnn_transformer_final_seed42_best.pt",
+    "size_bytes": 5588027
+  },
+  {
+    "file": "outputs/models/densenet121_final_seed17_best.pt",
+    "size_bytes": 28963959
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO0_seed17_best.pt",
+    "size_bytes": 4144473
+  },
+  {
+    "file": "outputs/models/efficientnet_b0_final_seed17_best.pt",
+    "size_bytes": 16997067
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO4_seed17_best.pt",
+    "size_bytes": 4144409
+  },
+  {
+    "file": "outputs/models/cnn_transformer_final_seed2026_best.pt",
+    "size_bytes": 5588687
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO1_seed17_best.pt",
+    "size_bytes": 4144473
+  },
+  {
+    "file": "outputs/models/efficientnet_b0_final_seed42_best.pt",
+    "size_bytes": 16996939
+  },
+  {
+    "file": "outputs/models/mobilenetv3_final_seed2026_best.pt",
+    "size_bytes": 4145351
+  },
+  {
+    "file": "outputs/models/efficientnet_b0_final_seed2026_best.pt",
+    "size_bytes": 16997739
+  },
+  {
+    "file": "outputs/models/densenet121_final_seed2026_best.pt",
+    "size_bytes": 28965365
+  },
+  {
+    "file": "outputs/reports/duplicate_quarantine_manifest.csv",
+    "size_bytes": 10490782
+  },
+  {
+    "file": "outputs/reports/complete_multisource_research_report.json",
+    "size_bytes": 2051500
+  },
+  {
+    "file": "outputs/reports/complete_dataset_provenance_audit.json",
+    "size_bytes": 1805158
+  },
+  {
+    "file": "outputs/reports/validation_manifest.csv",
+    "size_bytes": 19177
+  },
+  {
+    "file": "outputs/reports/multi_source_model_metrics.json",
+    "size_bytes": 50835
+  },
+  {
+    "file": "outputs/reports/train_manifest.csv",
+    "size_bytes": 58687
+  },
+  {
+    "file": "outputs/reports/Montgomery_repeated_external_manifest.csv",
+    "size_bytes": 50756
+  },
+  {
+    "file": "outputs/reports/hyperparameter_search.json",
+    "size_bytes": 1110
+  },
+  {
+    "file": "outputs/reports/paired_comparison_previous_quality_rebuild.json",
+    "size_bytes": 846
+  },
+  {
+    "file": "outputs/reports/paired_model_comparisons.json",
+    "size_bytes": 71616
+  },
+  {
+    "file": "outputs/reports/classical_ml_comparisons.json",
+    "size_bytes": 4761
+  },
+  {
+    "file": "outputs/reports/training_audit.json",
+    "size_bytes": 23215
+  },
+  {
+    "file": "outputs/reports/shenzhen_roi_coordinate_checks.csv",
+    "size_bytes": 14084
+  },
+  {
+    "file": "outputs/reports/image_quality_audit.csv",
+    "size_bytes": 1794558
+  },
+  {
+    "file": "outputs/reports/Shenzhen_internal_test_manifest.csv",
+    "size_bytes": 19331
+  },
+  {
+    "file": "outputs/reports/multi_seed_summary.json",
+    "size_bytes": 1753
+  }
+]

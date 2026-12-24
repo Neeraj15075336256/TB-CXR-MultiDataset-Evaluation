@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "TB-CXR-MultiDataset-Evaluation: code and results for a multi-dataset comparative evaluation of deep learning architectures for tuberculosis-labelled chest X-ray classification"
+type: software
+version: "1.0.0"
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/Neeraj15075336256/TB-CXR-MultiDataset-Evaluation"
+authors:
+  - family-names: Choudhary
+    given-names: Neeraj
+    orcid: "https://orcid.org/0009-0008-9470-0281"
+    email: "neeraj.choudhary@mitwpu.edu.in"
+    affiliation: "Department of Computer Engineering and Technology, Dr. Vishwanath Karad MIT-World Peace University, Pune, India"
+  - family-names: Kulkarni
+    given-names: Sheetal Abhijit
+    affiliation: "Department of Computer Engineering and Technology, Dr. Vishwanath Karad MIT-World Peace University, Pune, India"
+keywords:
+  - tuberculosis
+  - chest X-ray
+  - deep learning
+  - dataset shift
+  - explainability

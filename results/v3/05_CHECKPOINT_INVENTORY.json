@@ -1,0 +1,87 @@
+[
+  {
+    "file": "outputs/models/mobilenetv3_final_seed17_best.pt",
+    "size_bytes": 4145043,
+    "size_mb": 3.953
+  },
+  {
+    "file": "outputs/models/mobilenetv3_final_seed42_best.pt",
+    "size_bytes": 4144915,
+    "size_mb": 3.953
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO2_seed17_best.pt",
+    "size_bytes": 4144473,
+    "size_mb": 3.952
+  },
+  {
+    "file": "outputs/models/cnn_transformer_final_seed17_best.pt",
+    "size_bytes": 5588027,
+    "size_mb": 5.329
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO3_seed17_best.pt",
+    "size_bytes": 4144473,
+    "size_mb": 3.952
+  },
+  {
+    "file": "outputs/models/densenet121_final_seed42_best.pt",
+    "size_bytes": 28963895,
+    "size_mb": 27.622
+  },
+  {
+    "file": "outputs/models/cnn_transformer_final_seed42_best.pt",
+    "size_bytes": 5588027,
+    "size_mb": 5.329
+  },
+  {
+    "file": "outputs/models/densenet121_final_seed17_best.pt",
+    "size_bytes": 28963959,
+    "size_mb": 27.622
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO0_seed17_best.pt",
+    "size_bytes": 4144473,
+    "size_mb": 3.952
+  },
+  {
+    "file": "outputs/models/efficientnet_b0_final_seed17_best.pt",
+    "size_bytes": 16997067,
+    "size_mb": 16.21
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO4_seed17_best.pt",
+    "size_bytes": 4144409,
+    "size_mb": 3.952
+  },
+  {
+    "file": "outputs/models/cnn_transformer_final_seed2026_best.pt",
+    "size_bytes": 5588687,
+    "size_mb": 5.33
+  },
+  {
+    "file": "outputs/models/mobilenetv3_HPO1_seed17_best.pt",
+    "size_bytes": 4144473,
+    "size_mb": 3.952
+  },
+  {
+    "file": "outputs/models/efficientnet_b0_final_seed42_best.pt",
+    "size_bytes": 16996939,
+    "size_mb": 16.21
+  },
+  {
+    "file": "outputs/models/mobilenetv3_final_seed2026_best.pt",
+    "size_bytes": 4145351,
+    "size_mb": 3.953
+  },
+  {
+    "file": "outputs/models/efficientnet_b0_final_seed2026_best.pt",
+    "size_bytes": 16997739,
+    "size_mb": 16.21
+  },
+  {
+    "file": "outputs/models/densenet121_final_seed2026_best.pt",
+    "size_bytes": 28965365,
+    "size_mb": 27.624
+  }
+]

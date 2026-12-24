@@ -1,0 +1,47 @@
+{
+  "method": "bounded predeclared LR/weight-decay search on validation",
+  "trials": [
+    {
+      "trial": 0,
+      "lr": 0.0001,
+      "weight_decay": 1e-05,
+      "validation_auroc": 0.9323671497584541,
+      "validation_bce": 0.5258028283715248
+    },
+    {
+      "trial": 1,
+      "lr": 0.0002,
+      "weight_decay": 0.0001,
+      "validation_auroc": 0.9581320450885668,
+      "validation_bce": 0.3473113998770714
+    },
+    {
+      "trial": 2,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "validation_auroc": 0.9500805152979067,
+      "validation_bce": 0.29958388581871986
+    },
+    {
+      "trial": 3,
+      "lr": 0.0001,
+      "weight_decay": 0.0005,
+      "validation_auroc": 0.9323671497584541,
+      "validation_bce": 0.5262266024947166
+    },
+    {
+      "trial": 4,
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "validation_auroc": 0.9516908212560387,
+      "validation_bce": 0.2492583249695599
+    }
+  ],
+  "selected": {
+    "trial": 1,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "validation_auroc": 0.9581320450885668,
+    "validation_bce": 0.3473113998770714
+  }
+}

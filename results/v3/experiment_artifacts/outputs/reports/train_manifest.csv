@@ -1,0 +1,331 @@
+source_dataset,image_name,image_path,label,reading_exists,reading_text,width,height,mode,readable,sha256,exact_duplicate,needs_review,filename,domain,source_split,group_id,group_proxy,sample_id,domain_id
+shenzhen,CHNCXR_0005_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0005_0.png,0,True,"male 28yrs
+normal",3000,2933,P,True,b6ecef531c122e6d6a22cb0628ae72780bbbb86205a3bd5190c71fe1c8172075,False,False,CHNCXR_0005_0.png,Shenzhen,train,5,5,Shenzhen::b6ecef531c122e6d6a22cb0628ae72780bbbb86205a3bd5190c71fe1c8172075,0
+shenzhen,CHNCXR_0009_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0009_0.png,0,True,"female 71yrs
+normal",2516,2942,P,True,e545a56ebc40176f5fa22b100cc293d184af38305dc4ec142e96413a7041a9b1,False,False,CHNCXR_0009_0.png,Shenzhen,train,9,9,Shenzhen::e545a56ebc40176f5fa22b100cc293d184af38305dc4ec142e96413a7041a9b1,0
+shenzhen,CHNCXR_0021_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0021_0.png,0,True,"female 38yrs
+normal",2868,2953,P,True,2ff45c8985022b737ea9fd035b376ed5609d912ccfa0f3a23e8d0b2aeae305f0,False,False,CHNCXR_0021_0.png,Shenzhen,train,21,21,Shenzhen::2ff45c8985022b737ea9fd035b376ed5609d912ccfa0f3a23e8d0b2aeae305f0,0
+shenzhen,CHNCXR_0028_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0028_0.png,0,True,"male 39yrs
+normal",3000,2941,P,True,4ed3c271b22f7d074743ca17a8ead97ad518ba811165890d9cdc04165e0cf827,False,False,CHNCXR_0028_0.png,Shenzhen,train,28,28,Shenzhen::4ed3c271b22f7d074743ca17a8ead97ad518ba811165890d9cdc04165e0cf827,0
+shenzhen,CHNCXR_0033_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0033_0.png,0,True,"male 34yrs
+normal",3000,2957,P,True,d5ca162bdd8362937ea3028ce32765198f998e4b03122d7fadc93c1f1075f09f,False,False,CHNCXR_0033_0.png,Shenzhen,train,33,33,Shenzhen::d5ca162bdd8362937ea3028ce32765198f998e4b03122d7fadc93c1f1075f09f,0
+shenzhen,CHNCXR_0043_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0043_0.png,0,True,"male 38yrs
+normal",3000,2939,P,True,e7d37b208111e8f6c4da46048579cf2fa833cc1e8c1720c0cd98bc17f304d18a,False,False,CHNCXR_0043_0.png,Shenzhen,train,43,43,Shenzhen::e7d37b208111e8f6c4da46048579cf2fa833cc1e8c1720c0cd98bc17f304d18a,0
+shenzhen,CHNCXR_0050_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0050_0.png,0,True,"female 38yrs
+
+normal",3000,2947,P,True,7f2ed87c1158850566677377aa5bf2f8f2458c2453046a38e0228f58144b952f,False,False,CHNCXR_0050_0.png,Shenzhen,train,50,50,Shenzhen::7f2ed87c1158850566677377aa5bf2f8f2458c2453046a38e0228f58144b952f,0
+shenzhen,CHNCXR_0054_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0054_0.png,0,True,"female 25yrs
+
+normal",3000,2933,P,True,3cdef3384252496dbdfc75b4d2b814a3d19007fc0dd2ea85b05ab61880d55f8d,False,False,CHNCXR_0054_0.png,Shenzhen,train,54,54,Shenzhen::3cdef3384252496dbdfc75b4d2b814a3d19007fc0dd2ea85b05ab61880d55f8d,0
+shenzhen,CHNCXR_0055_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0055_0.png,0,True,"male 41yrs
+
+normal",2739,2941,P,True,2e3affdf18406edd4d4f535f601ab336f43fc05b54985683e628f4cc9e771df0,False,False,CHNCXR_0055_0.png,Shenzhen,train,55,55,Shenzhen::2e3affdf18406edd4d4f535f601ab336f43fc05b54985683e628f4cc9e771df0,0
+shenzhen,CHNCXR_0060_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0060_0.png,0,True,"female 33yrs
+
+normal",3000,2931,P,True,18ed5b055e0205e34e07e307c010ddc26bb4a22ab578b9636c2e9f5959130294,False,False,CHNCXR_0060_0.png,Shenzhen,train,60,60,Shenzhen::18ed5b055e0205e34e07e307c010ddc26bb4a22ab578b9636c2e9f5959130294,0
+shenzhen,CHNCXR_0063_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0063_0.png,0,True,"female 29yrs
+
+normal",3000,2939,P,True,f6f936c5a5adbf6112268baf16369cbb6708258a57cf3dd272df4155aa1e87e2,False,False,CHNCXR_0063_0.png,Shenzhen,train,63,63,Shenzhen::f6f936c5a5adbf6112268baf16369cbb6708258a57cf3dd272df4155aa1e87e2,0
+shenzhen,CHNCXR_0068_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0068_0.png,0,True,"male 31yrs
+
+normal",3000,2939,P,True,abdfd5a73adbea1371adc4602e0e0ac0ee6321e19b59fd55ca73694ba033ed54,False,False,CHNCXR_0068_0.png,Shenzhen,train,68,68,Shenzhen::abdfd5a73adbea1371adc4602e0e0ac0ee6321e19b59fd55ca73694ba033ed54,0
+shenzhen,CHNCXR_0074_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0074_0.png,0,True,"male 3yrs
+
+normal",1255,989,P,True,15dcdfe1346d6bc1700075523ba75598923a68feda47ca065a3364583c750c11,False,False,CHNCXR_0074_0.png,Shenzhen,train,74,74,Shenzhen::15dcdfe1346d6bc1700075523ba75598923a68feda47ca065a3364583c750c11,0
+shenzhen,CHNCXR_0075_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0075_0.png,0,True,"female 1 yrs
+
+normal",1233,1110,P,True,75964ccbbdc20225d576682c2f9064916861058d9f9c3455653ab0b042f82b4d,False,False,CHNCXR_0075_0.png,Shenzhen,train,75,75,Shenzhen::75964ccbbdc20225d576682c2f9064916861058d9f9c3455653ab0b042f82b4d,0
+shenzhen,CHNCXR_0078_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0078_0.png,0,True,"male 31yrs
+
+normal",3000,2967,P,True,c48f0362ac0160c190bfcf06c56f7cba3b2608ef4e37bd29b4dbb05a6c98fc2a,False,False,CHNCXR_0078_0.png,Shenzhen,train,78,78,Shenzhen::c48f0362ac0160c190bfcf06c56f7cba3b2608ef4e37bd29b4dbb05a6c98fc2a,0
+shenzhen,CHNCXR_0082_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0082_0.png,0,True,"male 45yrs
+
+normal",3000,2945,P,True,eef5914e44f3f0613abd3e12d51482423eff84298f04c23d3af8771e69309983,False,False,CHNCXR_0082_0.png,Shenzhen,train,82,82,Shenzhen::eef5914e44f3f0613abd3e12d51482423eff84298f04c23d3af8771e69309983,0
+shenzhen,CHNCXR_0095_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0095_0.png,0,True,"male 18yrs
+normal",3000,2949,P,True,d8efad2a54da68de29e6c759719875fbad135df3e42ad0d6766691cf3416bb00,False,False,CHNCXR_0095_0.png,Shenzhen,train,95,95,Shenzhen::d8efad2a54da68de29e6c759719875fbad135df3e42ad0d6766691cf3416bb00,0
+shenzhen,CHNCXR_0097_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0097_0.png,0,True,"female 30yrs
+normal",2260,2203,P,True,36ea4532c4955bae200778d0b90ea79c7982e96e843d1f03d72b5f5350d7464f,False,False,CHNCXR_0097_0.png,Shenzhen,train,97,97,Shenzhen::36ea4532c4955bae200778d0b90ea79c7982e96e843d1f03d72b5f5350d7464f,0
+shenzhen,CHNCXR_0104_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0104_0.png,0,True,"male 43yrs
+normal",2990,2989,P,True,7cd509e525feaa2ae39b3cc5e289e00d3d34e638c60ebbf57108832dfbfa7e22,False,False,CHNCXR_0104_0.png,Shenzhen,train,104,104,Shenzhen::7cd509e525feaa2ae39b3cc5e289e00d3d34e638c60ebbf57108832dfbfa7e22,0
+shenzhen,CHNCXR_0106_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0106_0.png,0,True,"male 26yrs
+normal",3000,2943,P,True,da8506020a7dc7d17b08365a31907db63d22b16cf1ea3a512697af6389019cd3,False,False,CHNCXR_0106_0.png,Shenzhen,train,106,106,Shenzhen::da8506020a7dc7d17b08365a31907db63d22b16cf1ea3a512697af6389019cd3,0
+shenzhen,CHNCXR_0110_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0110_0.png,0,True,"male 42yrs
+normal",2715,2946,P,True,539d96f52c192ad65975eb03f6f9cf8efebf92fd4f19d07ed4530f513f3ea1ad,False,False,CHNCXR_0110_0.png,Shenzhen,train,110,110,Shenzhen::539d96f52c192ad65975eb03f6f9cf8efebf92fd4f19d07ed4530f513f3ea1ad,0
+shenzhen,CHNCXR_0114_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0114_0.png,0,True,"male 20yrs
+normal",3000,2933,P,True,04068abab993879bdd7023dcbd88553f6ae6edfb49faf6406815508794ae42a3,False,False,CHNCXR_0114_0.png,Shenzhen,train,114,114,Shenzhen::04068abab993879bdd7023dcbd88553f6ae6edfb49faf6406815508794ae42a3,0
+shenzhen,CHNCXR_0115_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0115_0.png,0,True,"male 16month
+normal",1225,1149,P,True,7ef73890746c4024e2e1a66712435eed6368728b8d69c989bc11e17626292f4a,False,False,CHNCXR_0115_0.png,Shenzhen,train,115,115,Shenzhen::7ef73890746c4024e2e1a66712435eed6368728b8d69c989bc11e17626292f4a,0
+shenzhen,CHNCXR_0123_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0123_0.png,0,True,"female 64yrs
+normal",3000,2945,P,True,9d627581291641726a27dafa533de0fb2340712a6469bfe4382d29307dfa7861,False,False,CHNCXR_0123_0.png,Shenzhen,train,123,123,Shenzhen::9d627581291641726a27dafa533de0fb2340712a6469bfe4382d29307dfa7861,0
+shenzhen,CHNCXR_0124_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0124_0.png,0,True,"male 34yrs
+normal",2365,2889,P,True,223a6bc2916a7b1ddbc86072ad40d26c65b717ee8f6aa355e09635d6eb3211eb,False,False,CHNCXR_0124_0.png,Shenzhen,train,124,124,Shenzhen::223a6bc2916a7b1ddbc86072ad40d26c65b717ee8f6aa355e09635d6eb3211eb,0
+shenzhen,CHNCXR_0126_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0126_0.png,0,True,"female 65yrs
+normal",2997,2933,P,True,6a55bc65425d22c36869edbcbdf1d3d6e8258a376268deee06cdae958d7cd084,False,False,CHNCXR_0126_0.png,Shenzhen,train,126,126,Shenzhen::6a55bc65425d22c36869edbcbdf1d3d6e8258a376268deee06cdae958d7cd084,0
+shenzhen,CHNCXR_0128_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0128_0.png,0,True,"male 28yrs
+normal",2991,2992,P,True,d960285d9dc7b622c79051252980e369cc83c2e7b1a8abc72afa13ad4e14b4c1,False,False,CHNCXR_0128_0.png,Shenzhen,train,128,128,Shenzhen::d960285d9dc7b622c79051252980e369cc83c2e7b1a8abc72afa13ad4e14b4c1,0
+shenzhen,CHNCXR_0136_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0136_0.png,0,True,"male 30yrs
+normal",2997,2937,P,True,f79a14eebee9fbced6bc6aac324bad2aec51b7c99b1a5977dc669c30d168b0b1,False,False,CHNCXR_0136_0.png,Shenzhen,train,136,136,Shenzhen::f79a14eebee9fbced6bc6aac324bad2aec51b7c99b1a5977dc669c30d168b0b1,0
+shenzhen,CHNCXR_0139_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0139_0.png,0,True,"female  27yrs
+normal",3000,2931,P,True,092cdb70708f95032728f10d7f89dc53d9a4e17dabc8c5bf357379d42fe4ecb4,False,False,CHNCXR_0139_0.png,Shenzhen,train,139,139,Shenzhen::092cdb70708f95032728f10d7f89dc53d9a4e17dabc8c5bf357379d42fe4ecb4,0
+shenzhen,CHNCXR_0140_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0140_0.png,0,True,"female  39yrs
+normal",2227,2066,P,True,4a461369ad4c9fa33059ea610a702a22b259e2f8b2f715ccdaa3a06a353b354f,False,False,CHNCXR_0140_0.png,Shenzhen,train,140,140,Shenzhen::4a461369ad4c9fa33059ea610a702a22b259e2f8b2f715ccdaa3a06a353b354f,0
+shenzhen,CHNCXR_0144_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0144_0.png,0,True,"male 31yrs
+normal",2271,2768,P,True,0b63d6be464adb97c70e64ba8fbbad68c0208068cac39dd84c66704b0c138756,False,False,CHNCXR_0144_0.png,Shenzhen,train,144,144,Shenzhen::0b63d6be464adb97c70e64ba8fbbad68c0208068cac39dd84c66704b0c138756,0
+shenzhen,CHNCXR_0145_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0145_0.png,0,True,"male 45yrs
+normal",2990,2990,P,True,6eb1549be5f77779e1ca370888ae3219ee8dc80fdc61791ad2865b5fb47f2d65,False,False,CHNCXR_0145_0.png,Shenzhen,train,145,145,Shenzhen::6eb1549be5f77779e1ca370888ae3219ee8dc80fdc61791ad2865b5fb47f2d65,0
+shenzhen,CHNCXR_0147_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0147_0.png,0,True,"male 23yrs
+normal",3000,2951,P,True,26169d79c4df70f3119f38322403983abe9adf33ff03445330df23be80c8d9ef,False,False,CHNCXR_0147_0.png,Shenzhen,train,147,147,Shenzhen::26169d79c4df70f3119f38322403983abe9adf33ff03445330df23be80c8d9ef,0
+shenzhen,CHNCXR_0149_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0149_0.png,0,True,"male 31yrs 
+normal",2993,2995,P,True,f3d7b463d140f4b6071762cfa030a3ddba81f10824cfb7439673ff03cf796a3d,False,False,CHNCXR_0149_0.png,Shenzhen,train,149,149,Shenzhen::f3d7b463d140f4b6071762cfa030a3ddba81f10824cfb7439673ff03cf796a3d,0
+shenzhen,CHNCXR_0153_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0153_0.png,0,True,"female 37yrs
+normal",3000,2939,P,True,00f858efb2e1758210dcab040246e7eb1d2300ab8df2e612300132d0781cd9fe,False,False,CHNCXR_0153_0.png,Shenzhen,train,153,153,Shenzhen::00f858efb2e1758210dcab040246e7eb1d2300ab8df2e612300132d0781cd9fe,0
+shenzhen,CHNCXR_0155_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0155_0.png,0,True,"male 5yrs 
+normal",2253,1737,P,True,ea284f4fcbcc056719f984665c3110731124d5cefb087f542fa92b20dc990373,False,False,CHNCXR_0155_0.png,Shenzhen,train,155,155,Shenzhen::ea284f4fcbcc056719f984665c3110731124d5cefb087f542fa92b20dc990373,0
+shenzhen,CHNCXR_0156_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0156_0.png,0,True,"female  38yrs
+normal",2997,2957,P,True,3210cb8ce85ea0fa94e5e56d7518085126e697c101d0eff00b3dbccafb94ac2c,False,False,CHNCXR_0156_0.png,Shenzhen,train,156,156,Shenzhen::3210cb8ce85ea0fa94e5e56d7518085126e697c101d0eff00b3dbccafb94ac2c,0
+shenzhen,CHNCXR_0163_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0163_0.png,0,True,"male 28yrs
+normal",2989,2951,P,True,7d82e420050e7cdbf5a09eebef12e64382b2b0254f088da92e79d7e6ce4c6cc1,False,False,CHNCXR_0163_0.png,Shenzhen,train,163,163,Shenzhen::7d82e420050e7cdbf5a09eebef12e64382b2b0254f088da92e79d7e6ce4c6cc1,0
+shenzhen,CHNCXR_0166_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0166_0.png,0,True,"female 31yrs
+normal",2443,2527,P,True,1b677ad4571f4b99002b00c43e81bed2fac1193a1adc9ed2fde2585031d39f87,False,False,CHNCXR_0166_0.png,Shenzhen,train,166,166,Shenzhen::1b677ad4571f4b99002b00c43e81bed2fac1193a1adc9ed2fde2585031d39f87,0
+shenzhen,CHNCXR_0169_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0169_0.png,0,True,"male 2yrs
+normal",1671,1761,P,True,9bda74787e851d18e4ae1b54a885d2dd6f02435ea80b3a05803201f752cb5084,False,False,CHNCXR_0169_0.png,Shenzhen,train,169,169,Shenzhen::9bda74787e851d18e4ae1b54a885d2dd6f02435ea80b3a05803201f752cb5084,0
+shenzhen,CHNCXR_0170_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0170_0.png,0,True,"male 23yrs
+normal",3000,2953,P,True,edd789285a4692f06c4391b401170db1cffa5c2bc4fb715be7a0b9351c9a55e6,False,False,CHNCXR_0170_0.png,Shenzhen,train,170,170,Shenzhen::edd789285a4692f06c4391b401170db1cffa5c2bc4fb715be7a0b9351c9a55e6,0
+shenzhen,CHNCXR_0175_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0175_0.png,0,True,"female 70yrs
+normal",2205,2009,P,True,74b69b92cfb273cfd5bf5ffc082a1bc402eb0a24ca1f4914f6c3f84284e46b7a,False,False,CHNCXR_0175_0.png,Shenzhen,train,175,175,Shenzhen::74b69b92cfb273cfd5bf5ffc082a1bc402eb0a24ca1f4914f6c3f84284e46b7a,0
+shenzhen,CHNCXR_0177_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0177_0.png,0,True,"male 19yrs
+normal",2504,2530,P,True,ce9adb72484b529109444e4a3e888f893838b375083ec86209666b42bc6515ad,False,False,CHNCXR_0177_0.png,Shenzhen,train,177,177,Shenzhen::ce9adb72484b529109444e4a3e888f893838b375083ec86209666b42bc6515ad,0
+shenzhen,CHNCXR_0185_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0185_0.png,0,True,"male 44yrs
+normal",2793,2929,P,True,015de05b7bc5719cd6013b857681a74012a27e31ad4be10b390b695c91a96c6c,False,False,CHNCXR_0185_0.png,Shenzhen,train,185,185,Shenzhen::015de05b7bc5719cd6013b857681a74012a27e31ad4be10b390b695c91a96c6c,0
+shenzhen,CHNCXR_0194_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0194_0.png,0,True,"male 23yrs
+normal",2991,2992,P,True,32f78bec07a68679ed4fa53db2c11b557d23b117dc5dbfe90e6f11731d7ae7b4,False,False,CHNCXR_0194_0.png,Shenzhen,train,194,194,Shenzhen::32f78bec07a68679ed4fa53db2c11b557d23b117dc5dbfe90e6f11731d7ae7b4,0
+shenzhen,CHNCXR_0202_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0202_0.png,0,True,"female 64days
+normal",1130,948,P,True,887d2966fb9c0e0d3de654963684e17ed678373df2953282aa55672c95dd89a0,False,False,CHNCXR_0202_0.png,Shenzhen,train,202,202,Shenzhen::887d2966fb9c0e0d3de654963684e17ed678373df2953282aa55672c95dd89a0,0
+shenzhen,CHNCXR_0205_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0205_0.png,0,True,"male 1yr
+normal",1836,1811,P,True,430923da63781e0476753f367d62bb37173a0280ed769f3d5a0640dfac0666d8,False,False,CHNCXR_0205_0.png,Shenzhen,train,205,205,Shenzhen::430923da63781e0476753f367d62bb37173a0280ed769f3d5a0640dfac0666d8,0
+shenzhen,CHNCXR_0206_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0206_0.png,0,True,"male 3yrs
+normal",1893,1679,P,True,690493cfca161d3c4a5e6e93acd66a4313c50606cfe631083bf50a600088b48f,False,False,CHNCXR_0206_0.png,Shenzhen,train,206,206,Shenzhen::690493cfca161d3c4a5e6e93acd66a4313c50606cfe631083bf50a600088b48f,0
+shenzhen,CHNCXR_0210_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0210_0.png,0,True,"male 27yrs
+normal",2988,2990,P,True,afe28585597dd5e1bb5cc9af15f5e7158bf9d1b42c59e87f1dc4ed11a4064e15,False,False,CHNCXR_0210_0.png,Shenzhen,train,210,210,Shenzhen::afe28585597dd5e1bb5cc9af15f5e7158bf9d1b42c59e87f1dc4ed11a4064e15,0
+shenzhen,CHNCXR_0214_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0214_0.png,0,True,"male 31yrs
+normal",2627,2750,P,True,26dd4a4e91702d0cb8942a45d9387832261becc228651e48ae805565a9b59d62,False,False,CHNCXR_0214_0.png,Shenzhen,train,214,214,Shenzhen::26dd4a4e91702d0cb8942a45d9387832261becc228651e48ae805565a9b59d62,0
+shenzhen,CHNCXR_0215_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0215_0.png,0,True,"male 4yrs
+normal",1954,1993,P,True,5a719ff63308f6a20732f6a8a587636559ed267ab75112172f4845cd08215aea,False,False,CHNCXR_0215_0.png,Shenzhen,train,215,215,Shenzhen::5a719ff63308f6a20732f6a8a587636559ed267ab75112172f4845cd08215aea,0
+shenzhen,CHNCXR_0220_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0220_0.png,0,True,"male 45yrs
+normal",2554,2575,P,True,6302c806161ce7fe79ee621196ec739a06318710a4ef344696aee04aecf8036c,False,False,CHNCXR_0220_0.png,Shenzhen,train,220,220,Shenzhen::6302c806161ce7fe79ee621196ec739a06318710a4ef344696aee04aecf8036c,0
+shenzhen,CHNCXR_0223_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0223_0.png,0,True,"male 20yrs
+normal",3000,2939,P,True,c3b88b42612c4363814bce4fd08b8b1a6be4ba6649855e8e22a2fa44a5b844e5,False,False,CHNCXR_0223_0.png,Shenzhen,train,223,223,Shenzhen::c3b88b42612c4363814bce4fd08b8b1a6be4ba6649855e8e22a2fa44a5b844e5,0
+shenzhen,CHNCXR_0229_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0229_0.png,0,True,"female 40yrs
+normal",2982,2992,P,True,8886632b35a9a0733f250e646621c01beae2b2a8ff0b74fc08a7c97e74d71ab0,False,False,CHNCXR_0229_0.png,Shenzhen,train,229,229,Shenzhen::8886632b35a9a0733f250e646621c01beae2b2a8ff0b74fc08a7c97e74d71ab0,0
+shenzhen,CHNCXR_0230_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0230_0.png,0,True,"male 44yrs
+normal",2993,2989,P,True,e600f17352b3e569b7fdf05cd02db036dad7014ea8f3f947605d01983e126b5d,False,False,CHNCXR_0230_0.png,Shenzhen,train,230,230,Shenzhen::e600f17352b3e569b7fdf05cd02db036dad7014ea8f3f947605d01983e126b5d,0
+shenzhen,CHNCXR_0234_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0234_0.png,0,True,"male 23yrs
+normal",2992,2992,P,True,7db24e985daeac2a2cdea2e026d13d5c2b1b9f734ed45540244693d7b230214c,False,False,CHNCXR_0234_0.png,Shenzhen,train,234,234,Shenzhen::7db24e985daeac2a2cdea2e026d13d5c2b1b9f734ed45540244693d7b230214c,0
+shenzhen,CHNCXR_0241_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0241_0.png,0,True,"female 34yrs
+normal",2324,2344,P,True,81caefc25e73565642db27fe55c90ebf2be792ae190d782566e663bb2f47fb28,False,False,CHNCXR_0241_0.png,Shenzhen,train,241,241,Shenzhen::81caefc25e73565642db27fe55c90ebf2be792ae190d782566e663bb2f47fb28,0
+shenzhen,CHNCXR_0245_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0245_0.png,0,True,"male 23yrs
+normal",2991,2993,P,True,e77964ef7bf93f4a5e78a4f02255025dbc61b8699011807dadcd08d4913dcf5b,False,False,CHNCXR_0245_0.png,Shenzhen,train,245,245,Shenzhen::e77964ef7bf93f4a5e78a4f02255025dbc61b8699011807dadcd08d4913dcf5b,0
+shenzhen,CHNCXR_0251_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0251_0.png,0,True,"male 52yrs
+normal",2501,2537,P,True,7e001ff1a2eb7f7474c9351ee8aedd7a5c0f5c69e80265af81e5f3e58c19225b,False,False,CHNCXR_0251_0.png,Shenzhen,train,251,251,Shenzhen::7e001ff1a2eb7f7474c9351ee8aedd7a5c0f5c69e80265af81e5f3e58c19225b,0
+shenzhen,CHNCXR_0258_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0258_0.png,0,True,"male 30yrs
+normal",2997,2943,P,True,dab90a752d0fd8a309df367b01b4d8993489e3ee199ee80a02bf4b22789db90e,False,False,CHNCXR_0258_0.png,Shenzhen,train,258,258,Shenzhen::dab90a752d0fd8a309df367b01b4d8993489e3ee199ee80a02bf4b22789db90e,0
+shenzhen,CHNCXR_0261_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0261_0.png,0,True,"female 25yrs
+normal",3001,2956,P,True,497569344010ea5debacbcec9030d390fed4fef68e0087aa98a31147125207e4,False,False,CHNCXR_0261_0.png,Shenzhen,train,261,261,Shenzhen::497569344010ea5debacbcec9030d390fed4fef68e0087aa98a31147125207e4,0
+shenzhen,CHNCXR_0270_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0270_0.png,0,True,"male 28yrs
+normal",2991,2992,P,True,d82a7cc73d46821a5fd9e6453ab282f0527dd2e1600bcf033c5290105e6f1537,False,False,CHNCXR_0270_0.png,Shenzhen,train,270,270,Shenzhen::d82a7cc73d46821a5fd9e6453ab282f0527dd2e1600bcf033c5290105e6f1537,0
+shenzhen,CHNCXR_0275_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0275_0.png,0,True,"male 32yrs
+normal",2992,2994,P,True,00494cd79d63856c73c71b48d3571fba107a0f4f340c20e5d94a3d455317ed2b,False,False,CHNCXR_0275_0.png,Shenzhen,train,275,275,Shenzhen::00494cd79d63856c73c71b48d3571fba107a0f4f340c20e5d94a3d455317ed2b,0
+shenzhen,CHNCXR_0283_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0283_0.png,0,True,"male 25yrs
+normal",3000,2993,P,True,5b22260aa23e0880c763342d6f0caa29314f45905642735f03e83fb980241f5c,False,False,CHNCXR_0283_0.png,Shenzhen,train,283,283,Shenzhen::5b22260aa23e0880c763342d6f0caa29314f45905642735f03e83fb980241f5c,0
+shenzhen,CHNCXR_0285_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0285_0.png,0,True,"male 35yrs
+normal",3001,3001,P,True,b7bae0771a4c3f1f47bea613115bfd8e15bd46653f78eb85c173d6efab8a59e7,False,False,CHNCXR_0285_0.png,Shenzhen,train,285,285,Shenzhen::b7bae0771a4c3f1f47bea613115bfd8e15bd46653f78eb85c173d6efab8a59e7,0
+shenzhen,CHNCXR_0288_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0288_0.png,0,True,"male 28yrs
+normal",2324,2940,P,True,801c6ed9a321890e5fb5afda73bde5f5828d8ce122222dbd67b9c16e81f61073,False,False,CHNCXR_0288_0.png,Shenzhen,train,288,288,Shenzhen::801c6ed9a321890e5fb5afda73bde5f5828d8ce122222dbd67b9c16e81f61073,0
+shenzhen,CHNCXR_0291_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0291_0.png,0,True,"female 37yrs
+normal",2403,2449,P,True,06f02296b9a781ffbe09020fc2626bb37a87aed8008fe24ed4b356ac83b23c62,False,False,CHNCXR_0291_0.png,Shenzhen,train,291,291,Shenzhen::06f02296b9a781ffbe09020fc2626bb37a87aed8008fe24ed4b356ac83b23c62,0
+shenzhen,CHNCXR_0294_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0294_0.png,0,True,"female 30yrs
+normal",3000,2945,P,True,8607188d6e32d8471c768739ebf299382be7c5de6ed0da9c22dd26fbcf5db4a8,False,False,CHNCXR_0294_0.png,Shenzhen,train,294,294,Shenzhen::8607188d6e32d8471c768739ebf299382be7c5de6ed0da9c22dd26fbcf5db4a8,0
+shenzhen,CHNCXR_0297_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0297_0.png,0,True,"male 1yr
+normal",1418,1551,P,True,35951ffddc82d33271d57eff682d98ad73f247375680f7dfde33ef3d84ada89b,False,False,CHNCXR_0297_0.png,Shenzhen,train,297,297,Shenzhen::35951ffddc82d33271d57eff682d98ad73f247375680f7dfde33ef3d84ada89b,0
+shenzhen,CHNCXR_0300_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0300_0.png,0,True,"male 36yrs
+normal",3000,2951,P,True,afb4586a02fa39db6c65f24256a818df5d063fa5e80d5fdeb4698a06dc0951e3,False,False,CHNCXR_0300_0.png,Shenzhen,train,300,300,Shenzhen::afb4586a02fa39db6c65f24256a818df5d063fa5e80d5fdeb4698a06dc0951e3,0
+shenzhen,CHNCXR_0303_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0303_0.png,0,True,"male 3yrs
+normal",1872,1887,P,True,aac243997a81265af61c9bb30606fc4859c98e161d2a24bae494b1fd9977ae73,False,False,CHNCXR_0303_0.png,Shenzhen,train,303,303,Shenzhen::aac243997a81265af61c9bb30606fc4859c98e161d2a24bae494b1fd9977ae73,0
+shenzhen,CHNCXR_0304_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0304_0.png,0,True,"male 19yrs
+normal",3000,2945,P,True,46632021f312b6953ca92eabce58e58131c619e20fec6bd70946cbce2cce5539,False,False,CHNCXR_0304_0.png,Shenzhen,train,304,304,Shenzhen::46632021f312b6953ca92eabce58e58131c619e20fec6bd70946cbce2cce5539,0
+shenzhen,CHNCXR_0305_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0305_0.png,0,True,"male 24yrs
+normal",2689,3001,P,True,220fe7b4ada83837f479fc205b5d66ee76c1762e32a058610633de8e782542b7,False,False,CHNCXR_0305_0.png,Shenzhen,train,305,305,Shenzhen::220fe7b4ada83837f479fc205b5d66ee76c1762e32a058610633de8e782542b7,0
+shenzhen,CHNCXR_0309_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0309_0.png,0,True,"female 27yrs
+normal",3000,2915,P,True,b7211b9be607323b69156fddffd43656f912555097b0b0f33ed0dba3b16536b4,False,False,CHNCXR_0309_0.png,Shenzhen,train,309,309,Shenzhen::b7211b9be607323b69156fddffd43656f912555097b0b0f33ed0dba3b16536b4,0
+shenzhen,CHNCXR_0311_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0311_0.png,0,True,"male 39yr
+normal",3000,2955,P,True,3bbf042614dab88e614c6d2ab063c6f2ac7b8383eff6b1c71211232eed29f892,False,False,CHNCXR_0311_0.png,Shenzhen,train,311,311,Shenzhen::3bbf042614dab88e614c6d2ab063c6f2ac7b8383eff6b1c71211232eed29f892,0
+shenzhen,CHNCXR_0312_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0312_0.png,0,True,"female 47yrs
+normal",3000,2935,P,True,6b4f38ddd8a54b55a6e15bd75f829bbc4af6f6bbf757d37f1d27d27a49ce9f62,False,False,CHNCXR_0312_0.png,Shenzhen,train,312,312,Shenzhen::6b4f38ddd8a54b55a6e15bd75f829bbc4af6f6bbf757d37f1d27d27a49ce9f62,0
+shenzhen,CHNCXR_0318_0.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0318_0.png,0,True,"male 25yrs
+normal",3000,2935,P,True,e5f69a98be0f6364a1525e4f5764d82b6b79b5b28dd75b1c1bdfefc59171d75d,False,False,CHNCXR_0318_0.png,Shenzhen,train,318,318,Shenzhen::e5f69a98be0f6364a1525e4f5764d82b6b79b5b28dd75b1c1bdfefc59171d75d,0
+shenzhen,CHNCXR_0330_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0330_1.png,1,True,"male 32yrs
+STB
+ATB
+tuberculosis pleuritis",2632,2787,P,True,1e37ea2862a88cc62dbb99daf6df7a2c65dacf81759de35ddcbd5053fd772382,False,False,CHNCXR_0330_1.png,Shenzhen,train,330,330,Shenzhen::1e37ea2862a88cc62dbb99daf6df7a2c65dacf81759de35ddcbd5053fd772382,0
+shenzhen,CHNCXR_0335_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0335_1.png,1,True,"male 37yrs
+STB
+NATB",2569,2424,P,True,4beb801616103eb6ebe9b0b190664b9d2f011aa12485e0406b50fd1437ab0840,False,False,CHNCXR_0335_1.png,Shenzhen,train,335,335,Shenzhen::4beb801616103eb6ebe9b0b190664b9d2f011aa12485e0406b50fd1437ab0840,0
+shenzhen,CHNCXR_0344_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0344_1.png,1,True,"female 29yrs
+STB
+ATB",2499,2485,P,True,9cd4382110f86514e98ac8440d197f648856c4223cef562e2e25b2a9ddab30bd,False,False,CHNCXR_0344_1.png,Shenzhen,train,344,344,Shenzhen::9cd4382110f86514e98ac8440d197f648856c4223cef562e2e25b2a9ddab30bd,0
+shenzhen,CHNCXR_0347_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0347_1.png,1,True,"male 24yrs  	
+PTB in the left lower field",2678,2916,P,True,b223b0c2e62fe456baaad0f9e8811976ebeaa7900815cd6fc8a9fc3359566328,False,False,CHNCXR_0347_1.png,Shenzhen,train,347,347,Shenzhen::b223b0c2e62fe456baaad0f9e8811976ebeaa7900815cd6fc8a9fc3359566328,0
+shenzhen,CHNCXR_0348_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0348_1.png,1,True,"female 32yrs  	
+Bilateral secondary PTB , right pleural change after decortication",2485,2787,P,True,b148e6f8864cd1634505cc4ad58d258b8991cac20071ba7cb35819c3cbdff11a,False,False,CHNCXR_0348_1.png,Shenzhen,train,348,348,Shenzhen::b148e6f8864cd1634505cc4ad58d258b8991cac20071ba7cb35819c3cbdff11a,0
+shenzhen,CHNCXR_0353_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0353_1.png,1,True,"female 16yrs  	
+PTB in the left upper field",2307,2550,P,True,19b0e54acbc9d5c9d27543a15235ae2da4e13bdd2ca6c67dc5c57732e714f102,False,False,CHNCXR_0353_1.png,Shenzhen,train,353,353,Shenzhen::19b0e54acbc9d5c9d27543a15235ae2da4e13bdd2ca6c67dc5c57732e714f102,0
+shenzhen,CHNCXR_0354_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0354_1.png,1,True,"male 27yrs  	
+PTB in the right upper field",2618,2931,P,True,b8c27d7b9b035bad4112e43b2c37bd9a11dd7d068cc04e547a3ef1a2656e6743,False,False,CHNCXR_0354_1.png,Shenzhen,train,354,354,Shenzhen::b8c27d7b9b035bad4112e43b2c37bd9a11dd7d068cc04e547a3ef1a2656e6743,0
+shenzhen,CHNCXR_0355_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0355_1.png,1,True,"male 79yrs  	
+bilateral PTB",3001,2967,P,True,9497d8ffc2831ee48aa0fc2f4fca7ff930c0a7434fb58d52c2244f48981b4fc2,False,False,CHNCXR_0355_1.png,Shenzhen,train,355,355,Shenzhen::9497d8ffc2831ee48aa0fc2f4fca7ff930c0a7434fb58d52c2244f48981b4fc2,0
+shenzhen,CHNCXR_0359_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0359_1.png,1,True,"male 24yrs  	
+bilateral PTB,right upper field atelectasis",2552,2892,P,True,503eab71977c8021ab3678eccd2608943313c73a6ca39a6ada09ae628c534410,False,False,CHNCXR_0359_1.png,Shenzhen,train,359,359,Shenzhen::503eab71977c8021ab3678eccd2608943313c73a6ca39a6ada09ae628c534410,0
+shenzhen,CHNCXR_0361_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0361_1.png,1,True,"female 49yrs  	
+Bilateral secondary PTB, left encapsulated intrathoracic fluid",2646,2690,P,True,915db0f49ea8b63d330b9d4c0645b95eb724624dd9b4ca559f39ce3024353187,False,False,CHNCXR_0361_1.png,Shenzhen,train,361,361,Shenzhen::915db0f49ea8b63d330b9d4c0645b95eb724624dd9b4ca559f39ce3024353187,0
+shenzhen,CHNCXR_0362_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0362_1.png,1,True,"male 25yrs  	
+PTB in the right lower field",3001,2963,P,True,ea93396261a9cf03cc7cb9d4530d0ef79822044e517cd4719d098a61c07957df,False,False,CHNCXR_0362_1.png,Shenzhen,train,362,362,Shenzhen::ea93396261a9cf03cc7cb9d4530d0ef79822044e517cd4719d098a61c07957df,0
+shenzhen,CHNCXR_0367_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0367_1.png,1,True,"male 27yrs  	
+Old PTB in the right upper field",2485,2944,P,True,c4dc0b817d433fb81a1f135069576b64f8d91ebfa16da543ba4d32671858a844,False,False,CHNCXR_0367_1.png,Shenzhen,train,367,367,Shenzhen::c4dc0b817d433fb81a1f135069576b64f8d91ebfa16da543ba4d32671858a844,0
+shenzhen,CHNCXR_0372_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0372_1.png,1,True,"male 42yrs  	
+Right PTB",3000,2949,P,True,aa43028ad075847986c818d0866a461683a255181d6efd180178b549bc95e660,False,False,CHNCXR_0372_1.png,Shenzhen,train,372,372,Shenzhen::aa43028ad075847986c818d0866a461683a255181d6efd180178b549bc95e660,0
+shenzhen,CHNCXR_0376_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0376_1.png,1,True,"male 56yrs  	
+Right PTB",2991,2958,P,True,6b4f2f97b3bda9e24814a9b30fb377423e5720e74f1467ddb118e3a5dbdd69be,False,False,CHNCXR_0376_1.png,Shenzhen,train,376,376,Shenzhen::6b4f2f97b3bda9e24814a9b30fb377423e5720e74f1467ddb118e3a5dbdd69be,0
+shenzhen,CHNCXR_0379_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0379_1.png,1,True,"female 28yrs  	
+PTB in the bilateral upper field",2377,2240,P,True,e42505924420a827384ecf204254a46a2c369ddf7e7e87edf9ea6f8d98856726,False,False,CHNCXR_0379_1.png,Shenzhen,train,379,379,Shenzhen::e42505924420a827384ecf204254a46a2c369ddf7e7e87edf9ea6f8d98856726,0
+shenzhen,CHNCXR_0385_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0385_1.png,1,True,"male 60yrs  	
+Right PTB",2804,2947,P,True,757755c10ab4fa6173c59851dc12d64e3a8e0250d2c23bed59e1531b003b6302,False,False,CHNCXR_0385_1.png,Shenzhen,train,385,385,Shenzhen::757755c10ab4fa6173c59851dc12d64e3a8e0250d2c23bed59e1531b003b6302,0
+shenzhen,CHNCXR_0394_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0394_1.png,1,True,"male 45yrs  	
+right upper PTB",2994,2955,P,True,0bf41e7990908be2856dd25b806414374682f515200b0a251ac27e53b3c0e998,False,False,CHNCXR_0394_1.png,Shenzhen,train,394,394,Shenzhen::0bf41e7990908be2856dd25b806414374682f515200b0a251ac27e53b3c0e998,0
+shenzhen,CHNCXR_0398_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0398_1.png,1,True,"female 33yrs  	
+PTB in the right upper field",2344,2854,P,True,82da3c4f0c735bf37083cccca25c9cb341b6f86fe4f248a5bb7d9b41d1cc2997,False,False,CHNCXR_0398_1.png,Shenzhen,train,398,398,Shenzhen::82da3c4f0c735bf37083cccca25c9cb341b6f86fe4f248a5bb7d9b41d1cc2997,0
+shenzhen,CHNCXR_0414_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0414_1.png,1,True,"male 31yrs  	
+Right PTB",2544,2693,P,True,54210982577bb6fd164cc6880cf97e18abd876dc23559fe6a8d62a146997c371,False,False,CHNCXR_0414_1.png,Shenzhen,train,414,414,Shenzhen::54210982577bb6fd164cc6880cf97e18abd876dc23559fe6a8d62a146997c371,0
+shenzhen,CHNCXR_0417_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0417_1.png,1,True,"male 67yrs  	
+PTB in the right upper field,COPD",2747,2957,P,True,d518499ab1bfcc0b1d1364873e786ff2075a786163c2ab97234a6ae1f8283039,False,False,CHNCXR_0417_1.png,Shenzhen,train,417,417,Shenzhen::d518499ab1bfcc0b1d1364873e786ff2075a786163c2ab97234a6ae1f8283039,0
+shenzhen,CHNCXR_0423_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0423_1.png,1,True,"male 50yrs  	
+Bilateral secondary PTB",2993,2951,P,True,fe4203114de4bb60af211ad5cc46c8625b38851bd47866b2cc53015de259b491,False,False,CHNCXR_0423_1.png,Shenzhen,train,423,423,Shenzhen::fe4203114de4bb60af211ad5cc46c8625b38851bd47866b2cc53015de259b491,0
+shenzhen,CHNCXR_0424_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0424_1.png,1,True,"female 35yrs  	
+right secondary PTB, right pleurisy with  pleural effusion",2980,2944,P,True,20ddb2de9ce6d0b560a1409f439afa5bc70089d80213f16604e48337e7eff925,False,False,CHNCXR_0424_1.png,Shenzhen,train,424,424,Shenzhen::20ddb2de9ce6d0b560a1409f439afa5bc70089d80213f16604e48337e7eff925,0
+shenzhen,CHNCXR_0425_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0425_1.png,1,True,"male 43yrs  	
+Bilateral secondary PTB",2994,2946,P,True,1a57162df4d38a04d8219dfa098d75f3402c5d353160a7fa4f0569c2b6419fde,False,False,CHNCXR_0425_1.png,Shenzhen,train,425,425,Shenzhen::1a57162df4d38a04d8219dfa098d75f3402c5d353160a7fa4f0569c2b6419fde,0
+shenzhen,CHNCXR_0426_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0426_1.png,1,True,"male 33yrs  	
+PTB in the right upper field",2540,2813,P,True,6f09f37206bccc22da607903f819bca99e8d42f74f3fad7ea67b36b16863f455,False,False,CHNCXR_0426_1.png,Shenzhen,train,426,426,Shenzhen::6f09f37206bccc22da607903f819bca99e8d42f74f3fad7ea67b36b16863f455,0
+shenzhen,CHNCXR_0427_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0427_1.png,1,True,"male 24yrs  	
+secondary PTB  in the right upper field",2993,2945,P,True,3b68f17544e9cb67ff182a42192538ada599c78d3c107d9970474ddd4ea89c2b,False,False,CHNCXR_0427_1.png,Shenzhen,train,427,427,Shenzhen::3b68f17544e9cb67ff182a42192538ada599c78d3c107d9970474ddd4ea89c2b,0
+shenzhen,CHNCXR_0430_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0430_1.png,1,True,"female 48yrs  	
+PTB in the right upper field",2995,2944,P,True,799b10fd3f0eabfe34638ad77912ba60d58556df79761e4cca70cca691827b20,False,False,CHNCXR_0430_1.png,Shenzhen,train,430,430,Shenzhen::799b10fd3f0eabfe34638ad77912ba60d58556df79761e4cca70cca691827b20,0
+shenzhen,CHNCXR_0433_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0433_1.png,1,True,"male 26yrs  	
+Right PTB",3001,2942,P,True,e5eb0ef99651fd6e3e3682b2cd564c9ae3aaf49780e54e094502483381bae74b,False,False,CHNCXR_0433_1.png,Shenzhen,train,433,433,Shenzhen::e5eb0ef99651fd6e3e3682b2cd564c9ae3aaf49780e54e094502483381bae74b,0
+shenzhen,CHNCXR_0435_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0435_1.png,1,True,"male 22yrs  	
+left upper PTB, left pleurisy",2533,2416,P,True,94fd5ce6fbaa6c0d47d5307c3ca018866be4ec9a6dadfe0414abe72dce88c914,False,False,CHNCXR_0435_1.png,Shenzhen,train,435,435,Shenzhen::94fd5ce6fbaa6c0d47d5307c3ca018866be4ec9a6dadfe0414abe72dce88c914,0
+shenzhen,CHNCXR_0439_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0439_1.png,1,True,"male 34yrs  	
+bilateral PTB",2989,2949,P,True,4ba15405418db691d5e564a331e51be40d1262c5fd59b7dd2cb3e4e962fda78d,False,False,CHNCXR_0439_1.png,Shenzhen,train,439,439,Shenzhen::4ba15405418db691d5e564a331e51be40d1262c5fd59b7dd2cb3e4e962fda78d,0
+shenzhen,CHNCXR_0444_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0444_1.png,1,True,"male 15yrs  	
+left PTB",2980,2987,P,True,efd3b2fd57aec69c5e09cd16d71178fc5e4f2b58732caec6ad0f3fe582e2e7f7,False,False,CHNCXR_0444_1.png,Shenzhen,train,444,444,Shenzhen::efd3b2fd57aec69c5e09cd16d71178fc5e4f2b58732caec6ad0f3fe582e2e7f7,0
+shenzhen,CHNCXR_0448_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0448_1.png,1,True,"female 78yrs  	
+Bilateral secondary PTB",2107,2521,P,True,309b36fa1d60d8818f9060df8889ff9d0b57e5d30083344e1501be7bbc48d575,False,False,CHNCXR_0448_1.png,Shenzhen,train,448,448,Shenzhen::309b36fa1d60d8818f9060df8889ff9d0b57e5d30083344e1501be7bbc48d575,0
+shenzhen,CHNCXR_0449_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0449_1.png,1,True,"male 35yrs  	
+Bilateral secondary PTB",2996,2999,P,True,1ca698ac17e74f4e30c7abde790550087b72097216a4e1bb93fc3051d0395bb4,False,False,CHNCXR_0449_1.png,Shenzhen,train,449,449,Shenzhen::1ca698ac17e74f4e30c7abde790550087b72097216a4e1bb93fc3051d0395bb4,0
+shenzhen,CHNCXR_0450_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0450_1.png,1,True,"female 22yrs  	
+right secondary PTB",2992,2945,P,True,66c75a3c5ce63ba17a5200af2d9ab9547efa35d7e9f162fa9ab0e30b026e060b,False,False,CHNCXR_0450_1.png,Shenzhen,train,450,450,Shenzhen::66c75a3c5ce63ba17a5200af2d9ab9547efa35d7e9f162fa9ab0e30b026e060b,0
+shenzhen,CHNCXR_0453_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0453_1.png,1,True,"female 33yrs  	
+right secondary PTB",2992,2958,P,True,433b94c319432d0af63f12c8d9ae6f6faf8cddbfc2a5bbe3664cae141e629f30,False,False,CHNCXR_0453_1.png,Shenzhen,train,453,453,Shenzhen::433b94c319432d0af63f12c8d9ae6f6faf8cddbfc2a5bbe3664cae141e629f30,0
+shenzhen,CHNCXR_0455_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0455_1.png,1,True,"female 78yrs  	
+right secondary PTB  with bilateral  pleurisy",2986,2960,P,True,df171820d2187764f4a1eeb5a2bda9336cb63eb179494cc029dd25d00fcd8821,False,False,CHNCXR_0455_1.png,Shenzhen,train,455,455,Shenzhen::df171820d2187764f4a1eeb5a2bda9336cb63eb179494cc029dd25d00fcd8821,0
+shenzhen,CHNCXR_0460_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0460_1.png,1,True,"male 41yrs  	
+left PTB",2773,2930,P,True,acbf931eb45fc042711a0b136a9d3f885461ac719e98329a020b28b5f7b28922,False,False,CHNCXR_0460_1.png,Shenzhen,train,460,460,Shenzhen::acbf931eb45fc042711a0b136a9d3f885461ac719e98329a020b28b5f7b28922,0
+shenzhen,CHNCXR_0464_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0464_1.png,1,True,"male 45yrs  	
+Right PTB",2797,2990,P,True,f0aa89e5ff6592cb42277ce938f6d3961380a65d1b53cbf7e009a6b5f79bbc36,False,False,CHNCXR_0464_1.png,Shenzhen,train,464,464,Shenzhen::f0aa89e5ff6592cb42277ce938f6d3961380a65d1b53cbf7e009a6b5f79bbc36,0
+shenzhen,CHNCXR_0465_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0465_1.png,1,True,"male 24yrs  	
+Bilateral secondary PTB",2713,2792,P,True,b19fd9fc3b7b81e1062076b802494b27e7e6b8ebe5da601e0f2085d764b21ab8,False,False,CHNCXR_0465_1.png,Shenzhen,train,465,465,Shenzhen::b19fd9fc3b7b81e1062076b802494b27e7e6b8ebe5da601e0f2085d764b21ab8,0
+shenzhen,CHNCXR_0468_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0468_1.png,1,True,"female 29yrs  	
+Right PTB",2441,2690,P,True,edc4ac77a596a79680a4bc2b5ac3a4bbd803205f7031274100c69eab15630c81,False,False,CHNCXR_0468_1.png,Shenzhen,train,468,468,Shenzhen::edc4ac77a596a79680a4bc2b5ac3a4bbd803205f7031274100c69eab15630c81,0
+shenzhen,CHNCXR_0475_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0475_1.png,1,True,"male 36yrs  	
+bilateral PTB",2576,2947,P,True,714f0acaa63462b77ecefd85ee367598b6c633f5bfac1cfc2515f059b116c0ef,False,False,CHNCXR_0475_1.png,Shenzhen,train,475,475,Shenzhen::714f0acaa63462b77ecefd85ee367598b6c633f5bfac1cfc2515f059b116c0ef,0
+shenzhen,CHNCXR_0479_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0479_1.png,1,True,"male 56yrs  	
+PTB in the left upper field",2739,2986,P,True,1795d3cfdf716af6ee2eb382a356a384498650bbfe52b2786a44c9f079c8e656,False,False,CHNCXR_0479_1.png,Shenzhen,train,479,479,Shenzhen::1795d3cfdf716af6ee2eb382a356a384498650bbfe52b2786a44c9f079c8e656,0
+shenzhen,CHNCXR_0480_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0480_1.png,1,True,"female 41yrs  	
+PTB in the bilateral upper field",2581,2688,P,True,b68d53d40120c453624901d633b4b03bc63d24819c9a51a8f7356c51928e47d4,False,False,CHNCXR_0480_1.png,Shenzhen,train,480,480,Shenzhen::b68d53d40120c453624901d633b4b03bc63d24819c9a51a8f7356c51928e47d4,0
+shenzhen,CHNCXR_0490_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0490_1.png,1,True,"male 27yrs  	
+bilateral PTB",3001,3001,P,True,186bdf1eea745c3f39f593d9ed84e2986ed691358512a231482e3445ee8663cb,False,False,CHNCXR_0490_1.png,Shenzhen,train,490,490,Shenzhen::186bdf1eea745c3f39f593d9ed84e2986ed691358512a231482e3445ee8663cb,0
+shenzhen,CHNCXR_0499_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0499_1.png,1,True,"male 25yrs  	
+Right PTB",2442,2475,P,True,d0592690d6b6891c0523cf5156d645ce0bb69695fa0c678377bcd2a5a0ff2705,False,False,CHNCXR_0499_1.png,Shenzhen,train,499,499,Shenzhen::d0592690d6b6891c0523cf5156d645ce0bb69695fa0c678377bcd2a5a0ff2705,0
+shenzhen,CHNCXR_0500_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0500_1.png,1,True,"female 22yrs  	
+bilateral PTB",2346,2751,P,True,b56bc5e903aef58cf7b368fc00d1483e7efcd0e4a6967fe49e947b124d200f8d,False,False,CHNCXR_0500_1.png,Shenzhen,train,500,500,Shenzhen::b56bc5e903aef58cf7b368fc00d1483e7efcd0e4a6967fe49e947b124d200f8d,0
+shenzhen,CHNCXR_0504_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0504_1.png,1,True,"male 19yrs  	
+PTB in the left lower field",3000,2965,P,True,d276626b46a02b19d77b8ba3b3c9e7da52113e3558e6aa55fd671801806887a7,False,False,CHNCXR_0504_1.png,Shenzhen,train,504,504,Shenzhen::d276626b46a02b19d77b8ba3b3c9e7da52113e3558e6aa55fd671801806887a7,0
+shenzhen,CHNCXR_0505_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0505_1.png,1,True,"male 26yrs  	
+Right PTB",2599,2903,P,True,117c4b9ce760925bbc6897da1013a300e5b12e2b820d1356350d6a3a94fd3aa8,False,False,CHNCXR_0505_1.png,Shenzhen,train,505,505,Shenzhen::117c4b9ce760925bbc6897da1013a300e5b12e2b820d1356350d6a3a94fd3aa8,0
+shenzhen,CHNCXR_0508_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0508_1.png,1,True,"male 51yrs  	
+bilateral PTB",2985,2959,P,True,46eb2507f028076cde0e2ab860b1e34e6db3a8a1124fdcfa59b80450953b511e,False,False,CHNCXR_0508_1.png,Shenzhen,train,508,508,Shenzhen::46eb2507f028076cde0e2ab860b1e34e6db3a8a1124fdcfa59b80450953b511e,0
+shenzhen,CHNCXR_0509_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0509_1.png,1,True,"male 25yrs  	
+Right PTB",2536,2854,P,True,412248fb0f99287de989ed2fd62abb8b033bac319b0f6d7e185e573c9ee68d74,False,False,CHNCXR_0509_1.png,Shenzhen,train,509,509,Shenzhen::412248fb0f99287de989ed2fd62abb8b033bac319b0f6d7e185e573c9ee68d74,0
+shenzhen,CHNCXR_0513_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0513_1.png,1,True,"male 74yrs  	
+Right PTB",2387,2793,P,True,0574d53116809dfbd55c4ef4009d369c2df6417c3e3111627dd5b364ec2dcb45,False,False,CHNCXR_0513_1.png,Shenzhen,train,513,513,Shenzhen::0574d53116809dfbd55c4ef4009d369c2df6417c3e3111627dd5b364ec2dcb45,0
+shenzhen,CHNCXR_0517_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0517_1.png,1,True,"female 29yrs  	
+PTB in the right upper field",2452,2694,P,True,6d915ae9a195b251f32ccd2753b0c454fc3ff3137a0cefbfd88efdc7f77f5983,False,False,CHNCXR_0517_1.png,Shenzhen,train,517,517,Shenzhen::6d915ae9a195b251f32ccd2753b0c454fc3ff3137a0cefbfd88efdc7f77f5983,0
+shenzhen,CHNCXR_0522_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0522_1.png,1,True,"male 33yrs  	
+bilateral PTB",2659,2988,P,True,9eeea69c640888630806380ac20fda770edadb191ff88245f737edd00d9ebf0f,False,False,CHNCXR_0522_1.png,Shenzhen,train,522,522,Shenzhen::9eeea69c640888630806380ac20fda770edadb191ff88245f737edd00d9ebf0f,0
+shenzhen,CHNCXR_0531_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0531_1.png,1,True,"female 23yrs  	
+bilateral PTB",2515,2528,P,True,d54681f691e7357256b1a71e29161a66a1d3b8170803c9c8161a7fcd9c9d73a7,False,False,CHNCXR_0531_1.png,Shenzhen,train,531,531,Shenzhen::d54681f691e7357256b1a71e29161a66a1d3b8170803c9c8161a7fcd9c9d73a7,0
+shenzhen,CHNCXR_0532_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0532_1.png,1,True,"female 45yrs  	
+PTB in the right upper field",2464,2304,P,True,8f0b3727dee81bdd15955a5dfb1ac5a9daa0c7a88af49109021c3da4d5dfaed5,False,False,CHNCXR_0532_1.png,Shenzhen,train,532,532,Shenzhen::8f0b3727dee81bdd15955a5dfb1ac5a9daa0c7a88af49109021c3da4d5dfaed5,0
+shenzhen,CHNCXR_0535_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0535_1.png,1,True,"male 21yrs  	
+PTB in the right lower field",2671,2897,P,True,85253ef71cb4c4295abb6158c94833deb912ce82ec9f52244eaa0d6d65335d23,False,False,CHNCXR_0535_1.png,Shenzhen,train,535,535,Shenzhen::85253ef71cb4c4295abb6158c94833deb912ce82ec9f52244eaa0d6d65335d23,0
+shenzhen,CHNCXR_0542_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0542_1.png,1,True,"female 24yrs  	
+PTB in the right upper field",2372,2406,P,True,346f4f6f4cd24cad8e012979591d30f01593d2b7a4fe5566097eb81489d58e7e,False,False,CHNCXR_0542_1.png,Shenzhen,train,542,542,Shenzhen::346f4f6f4cd24cad8e012979591d30f01593d2b7a4fe5566097eb81489d58e7e,0
+shenzhen,CHNCXR_0543_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0543_1.png,1,True,"male 28yrs  	
+PTB in the left upper field",2607,2572,P,True,9a26fbb63bc82b5bc8dfb5aa1a2728c0bed2d95ff847000240632fc1e0990e6d,False,False,CHNCXR_0543_1.png,Shenzhen,train,543,543,Shenzhen::9a26fbb63bc82b5bc8dfb5aa1a2728c0bed2d95ff847000240632fc1e0990e6d,0
+shenzhen,CHNCXR_0550_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0550_1.png,1,True,"male 82yrs  	
+Right PTB",2521,2751,P,True,eb2b4c94e580ef7d608816d51ed11bcce410dfcbf54d77ec9c086440f759c5dd,False,False,CHNCXR_0550_1.png,Shenzhen,train,550,550,Shenzhen::eb2b4c94e580ef7d608816d51ed11bcce410dfcbf54d77ec9c086440f759c5dd,0
+shenzhen,CHNCXR_0554_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0554_1.png,1,True,"male 23yrs  	
+Left PTB",2612,2771,P,True,b9f8547c229c043c0de5acc1c3b3dfa8b9c6182a628a6728c9b38d8e52a9b3be,False,False,CHNCXR_0554_1.png,Shenzhen,train,554,554,Shenzhen::b9f8547c229c043c0de5acc1c3b3dfa8b9c6182a628a6728c9b38d8e52a9b3be,0
+shenzhen,CHNCXR_0555_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0555_1.png,1,True,"male 22yrs  	
+bilateral hematogenous disseminated PTB",2497,2606,P,True,0790cf5edaaee8d18ef5bf4a89709ffd3224b117b5dd0a4738958454370ffc5a,False,False,CHNCXR_0555_1.png,Shenzhen,train,555,555,Shenzhen::0790cf5edaaee8d18ef5bf4a89709ffd3224b117b5dd0a4738958454370ffc5a,0
+shenzhen,CHNCXR_0557_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0557_1.png,1,True,"male 27yrs  	
+Right PTB",2792,2955,P,True,71b6b7c9ed9269abddd2a6086cb97a6de30d094857293b843b82c15c2432d3d5,False,False,CHNCXR_0557_1.png,Shenzhen,train,557,557,Shenzhen::71b6b7c9ed9269abddd2a6086cb97a6de30d094857293b843b82c15c2432d3d5,0
+shenzhen,CHNCXR_0559_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0559_1.png,1,True,"male 40yrs  	
+Right PTB",2735,2883,P,True,9e040376be18dbdb2dac71aa18bc1b8052441e5e13528a6765db4af9b34971fa,False,False,CHNCXR_0559_1.png,Shenzhen,train,559,559,Shenzhen::9e040376be18dbdb2dac71aa18bc1b8052441e5e13528a6765db4af9b34971fa,0
+shenzhen,CHNCXR_0569_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0569_1.png,1,True,"male 51yrs  	
+bilateral PTB",2503,2988,P,True,292b29be37ee89ea384d4dbd2a37a2e45174ba5c691decc01884655507381a3b,False,False,CHNCXR_0569_1.png,Shenzhen,train,569,569,Shenzhen::292b29be37ee89ea384d4dbd2a37a2e45174ba5c691decc01884655507381a3b,0
+shenzhen,CHNCXR_0577_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0577_1.png,1,True,"female 74yrs  	
+Right PTB",2384,2319,P,True,866e9c7d2bbd60409469991a191b5680aa03dbb906165b1d823c77d44f8ab317,False,False,CHNCXR_0577_1.png,Shenzhen,train,577,577,Shenzhen::866e9c7d2bbd60409469991a191b5680aa03dbb906165b1d823c77d44f8ab317,0
+shenzhen,CHNCXR_0587_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0587_1.png,1,True,"male 34yrs  	
+left PTB",2996,2989,P,True,92520cc413d231dcd2d18110e503964f7d52326f27c22d1429ad52ee3fd3c165,False,False,CHNCXR_0587_1.png,Shenzhen,train,587,587,Shenzhen::92520cc413d231dcd2d18110e503964f7d52326f27c22d1429ad52ee3fd3c165,0
+shenzhen,CHNCXR_0594_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0594_1.png,1,True,"female 29yrs  	
+bilateral PTB",2356,2506,P,True,870150b7993d952c27adb212648b690c1d2401448c9883b6241ca00c19cb8872,False,False,CHNCXR_0594_1.png,Shenzhen,train,594,594,Shenzhen::870150b7993d952c27adb212648b690c1d2401448c9883b6241ca00c19cb8872,0
+shenzhen,CHNCXR_0598_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0598_1.png,1,True,"female 15yrs  	
+bilateral PTB, right pleurisy",2221,2179,P,True,c6762cc28ba530870834e604724ce93ba1c1991f185fd05a124b814a81c2a862,False,False,CHNCXR_0598_1.png,Shenzhen,train,598,598,Shenzhen::c6762cc28ba530870834e604724ce93ba1c1991f185fd05a124b814a81c2a862,0
+shenzhen,CHNCXR_0599_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0599_1.png,1,True,"male 39yrs  	
+Right PTB",3000,2975,P,True,7e2425fd404a825f23b17e27dfc03e65e14a56371f89666f70b40494b1320697,False,False,CHNCXR_0599_1.png,Shenzhen,train,599,599,Shenzhen::7e2425fd404a825f23b17e27dfc03e65e14a56371f89666f70b40494b1320697,0
+shenzhen,CHNCXR_0604_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0604_1.png,1,True,"male 35yrs  	
+Right PTB",3000,2967,P,True,c7ad01dfd179f2125d5920318f50dfdc9a781716688637f6a14df96b98c6cdd4,False,False,CHNCXR_0604_1.png,Shenzhen,train,604,604,Shenzhen::c7ad01dfd179f2125d5920318f50dfdc9a781716688637f6a14df96b98c6cdd4,0
+shenzhen,CHNCXR_0608_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0608_1.png,1,True,"male 37yrs  	
+left PTB",2995,2986,P,True,99fe500800b54c591ecc3aacef1cc4dc2e033589b964813d32965c7ac0bbe00c,False,False,CHNCXR_0608_1.png,Shenzhen,train,608,608,Shenzhen::99fe500800b54c591ecc3aacef1cc4dc2e033589b964813d32965c7ac0bbe00c,0
+shenzhen,CHNCXR_0609_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0609_1.png,1,True,"male 26yrs  	
+PTB in the left upper field",2725,2776,P,True,d119ef379070dae3ebc5723c14dd8de7b3352aba27211844c438db8c66877949,False,False,CHNCXR_0609_1.png,Shenzhen,train,609,609,Shenzhen::d119ef379070dae3ebc5723c14dd8de7b3352aba27211844c438db8c66877949,0
+shenzhen,CHNCXR_0611_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0611_1.png,1,True,"female 20yrs  	
+PTB in the right upper field",2479,2680,P,True,60c4433f7c74fdb80e81428ec30bae4543faffe4656eea1edae3e83faef9b2ba,False,False,CHNCXR_0611_1.png,Shenzhen,train,611,611,Shenzhen::60c4433f7c74fdb80e81428ec30bae4543faffe4656eea1edae3e83faef9b2ba,0
+shenzhen,CHNCXR_0615_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0615_1.png,1,True,"female 40yrs  	
+PTB in the right upper field",2387,2730,P,True,08c6877de83abbb159d8e74fb17dec6e806113ece8e749aef0df4a738d77fb55,False,False,CHNCXR_0615_1.png,Shenzhen,train,615,615,Shenzhen::08c6877de83abbb159d8e74fb17dec6e806113ece8e749aef0df4a738d77fb55,0
+shenzhen,CHNCXR_0625_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0625_1.png,1,True,"male 30yrs  	
+PTB in the right upper field",2350,2841,P,True,d3cdbe26aba78e8c9a43abee4bb39fdde2ec318eebeb5fb5f4afd90e0b0eb260,False,False,CHNCXR_0625_1.png,Shenzhen,train,625,625,Shenzhen::d3cdbe26aba78e8c9a43abee4bb39fdde2ec318eebeb5fb5f4afd90e0b0eb260,0
+shenzhen,CHNCXR_0629_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0629_1.png,1,True,"male 62yrs  	
+Bilateral secondary PTB",2457,2501,P,True,8a16f075e2ae2bc2dfe9808117df3b59c5ff0e0c1eef18398dd274b4ae284b3d,False,False,CHNCXR_0629_1.png,Shenzhen,train,629,629,Shenzhen::8a16f075e2ae2bc2dfe9808117df3b59c5ff0e0c1eef18398dd274b4ae284b3d,0
+shenzhen,CHNCXR_0630_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0630_1.png,1,True,"male 2yrs  	
+secondary PTB  in the bilateral upper field",2997,2985,P,True,6308cebede2e3e5876e4055e0faea755a88408fd13e302f752236c72b4ce4642,False,False,CHNCXR_0630_1.png,Shenzhen,train,630,630,Shenzhen::6308cebede2e3e5876e4055e0faea755a88408fd13e302f752236c72b4ce4642,0
+shenzhen,CHNCXR_0633_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0633_1.png,1,True,"male35yrs  	
+PTB in the left upper field",2610,2533,P,True,fb9f165c50c5bfa458474681868d225d95a2fa018fb8f1417ae06a1b1443bd14,False,False,CHNCXR_0633_1.png,Shenzhen,train,633,633,Shenzhen::fb9f165c50c5bfa458474681868d225d95a2fa018fb8f1417ae06a1b1443bd14,0
+shenzhen,CHNCXR_0635_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0635_1.png,1,True,"male 65yrs  	
+bilateral PTB",2399,2952,P,True,65235fba6dcfa5d85776077b1118864d261180767ad5fe9cb020a2212fadda59,False,False,CHNCXR_0635_1.png,Shenzhen,train,635,635,Shenzhen::65235fba6dcfa5d85776077b1118864d261180767ad5fe9cb020a2212fadda59,0
+shenzhen,CHNCXR_0650_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0650_1.png,1,True,"Male , 50yrs  	
+secondary PTB  in the right upper field",2676,2988,RGB,True,83a10d8a034c76a45949e1093b81c89e378d3efd9f16fdb2d86bc131c4bb6234,False,False,CHNCXR_0650_1.png,Shenzhen,train,650,650,Shenzhen::83a10d8a034c76a45949e1093b81c89e378d3efd9f16fdb2d86bc131c4bb6234,0
+shenzhen,CHNCXR_0653_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0653_1.png,1,True,"Male, 69yrs  	
+bilateral secondary PTB  with pleural thickening",2336,2550,RGB,True,c24458a8335dd2f1262192f0bb4b20690b05c5081b43388554492906b9a42dd4,False,False,CHNCXR_0653_1.png,Shenzhen,train,653,653,Shenzhen::c24458a8335dd2f1262192f0bb4b20690b05c5081b43388554492906b9a42dd4,0
+shenzhen,CHNCXR_0654_1.png,/kaggle/working/TB_CXR_MULTISOURCE_V3_20261219_085321/data/Shenzhen/CXR_png/CHNCXR_0654_1.png,1,True,"Male , 28yrs  	
+Right secondary PTB",2057,2283,RGB,True,ebfc6de36b0c570abb7a2a4f950315b49bd5a089659b5aba3b7d9b7f8a68e6d5,False,False,CHNCXR_0654_1.png,Shenzhen,train,654,654,Shenzhen::ebfc6de36b0c570abb7a2a4f950315b49bd5a089659b5aba3b7d9b7f8a68e6d5,0

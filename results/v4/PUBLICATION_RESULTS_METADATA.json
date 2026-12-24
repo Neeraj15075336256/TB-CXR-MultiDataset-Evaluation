@@ -1,0 +1,84 @@
+{
+    "created": "2026-12-19T18:29:10.982262",
+    "source_test_metrics": "/kaggle/working/TB_CXR_V4_20261219_144417/V4_PER_DATASET_TEST_METRICS_WITH_CI.csv",
+    "source_validation_metrics": "/kaggle/working/TB_CXR_V4_20261219_144417/V4_VALIDATION_METRICS.csv",
+    "ranking_method": "Macro-average AUROC across available V4 test datasets",
+    "selected_models": [
+        "CNN-Transformer",
+        "DenseNet121",
+        "MobileNetV3",
+        "EfficientNet-B0"
+    ],
+    "datasets_found": [
+        "DA",
+        "DB",
+        "TBX11K"
+    ],
+    "expected_datasets": [
+        "TBX11K",
+        "DA",
+        "DB"
+    ],
+    "test_rows": 12,
+    "available_metrics": [
+        "n_samples",
+        "auroc",
+        "auprc",
+        "accuracy",
+        "balanced_accuracy",
+        "precision",
+        "sensitivity",
+        "specificity",
+        "f1",
+        "brier",
+        "threshold",
+        "tn",
+        "fp",
+        "fn",
+        "tp"
+    ],
+    "confidence_interval_columns": {
+        "auroc": {
+            "lower": "auroc_ci95_lower",
+            "upper": "auroc_ci95_upper"
+        },
+        "auprc": {
+            "lower": "auprc_ci95_lower",
+            "upper": "auprc_ci95_upper"
+        },
+        "accuracy": {
+            "lower": "accuracy_ci95_lower",
+            "upper": "accuracy_ci95_upper"
+        },
+        "balanced_accuracy": {
+            "lower": "balanced_accuracy_ci95_lower",
+            "upper": "balanced_accuracy_ci95_upper"
+        },
+        "sensitivity": {
+            "lower": "sensitivity_ci95_lower",
+            "upper": "sensitivity_ci95_upper"
+        },
+        "specificity": {
+            "lower": "specificity_ci95_lower",
+            "upper": "specificity_ci95_upper"
+        },
+        "f1": {
+            "lower": "f1_ci95_lower",
+            "upper": "f1_ci95_upper"
+        },
+        "brier": {
+            "lower": "brier_ci95_lower",
+            "upper": "brier_ci95_upper"
+        }
+    },
+    "decision_threshold": 0.5,
+    "scientific_caveats": [
+        "V4 TBX11K test subset was carved from official TBX11K training data; it is not the official unlabeled TBX11K test set.",
+        "DA and DB are source-specific held-out subsets, not fully independent external validation cohorts.",
+        "The local DB dataset is incomplete compared with the expected source cohort.",
+        "Patient-level independence has not been established.",
+        "Confidence intervals are image-level where supplied.",
+        "Dataset labels do not establish microbiologically confirmed active tuberculosis.",
+        "Mean AUROC ranking is descriptive and does not prove statistically significant model superiority."
+    ]
+}

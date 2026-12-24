@@ -1,0 +1,16 @@
+{
+  "Shenzhen_internal_test": {
+    "status": "saved_prediction_files_not_found",
+    "expected": [
+      "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/previous_quality_rebuild_predictions/mobilenetv3_baseline_Shenzhen_internal_test.csv",
+      "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/previous_quality_rebuild_predictions/mobilenetv3_transformer_Shenzhen_internal_test.csv"
+    ]
+  },
+  "Montgomery_external_test": {
+    "status": "saved_prediction_files_not_found",
+    "expected": [
+      "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/previous_quality_rebuild_predictions/mobilenetv3_baseline_Montgomery_external_test.csv",
+      "/kaggle/working/TB_CXR_MULTISOURCE_V3_REUSE_20261219_104609/previous_quality_rebuild_predictions/mobilenetv3_transformer_Montgomery_external_test.csv"
+    ]
+  }
+}

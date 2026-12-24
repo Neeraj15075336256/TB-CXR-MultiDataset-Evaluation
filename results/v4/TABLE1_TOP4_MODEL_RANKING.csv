@@ -1,0 +1,5 @@
+Rank,Model,Mean_AUROC,Datasets_Evaluated,Test_Rows
+1,CNN-Transformer,0.8959083078283343,3,3
+2,DenseNet121,0.8893577121449138,3,3
+3,MobileNetV3,0.8761664495907864,3,3
+4,EfficientNet-B0,0.8635864523113197,3,3

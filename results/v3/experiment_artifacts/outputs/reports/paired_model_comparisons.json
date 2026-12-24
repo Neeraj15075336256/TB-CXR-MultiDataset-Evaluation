@@ -1,0 +1,2250 @@
+{
+  "Shenzhen_internal_test": {
+    "mobilenetv3_seed17__vs__mobilenetv3_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.026155864197531003,
+          0.018461538461538418
+        ],
+        "delta_auprc_95ci": [
+          -0.038571275008283154,
+          0.01647610503963025
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__mobilenetv3_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.05076923076923079,
+          0.05873015873015863
+        ],
+        "delta_auprc_95ci": [
+          -0.019286482834010722,
+          0.05322182974087355
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__efficientnet_b0_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.11270226899537249,
+          0.02153846153846151
+        ],
+        "delta_auprc_95ci": [
+          -0.04685165957952186,
+          0.05880267812839148
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__efficientnet_b0_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.06947756410256407,
+          0.04038216281469652
+        ],
+        "delta_auprc_95ci": [
+          -0.026335533119544643,
+          0.10216255006165662
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__efficientnet_b0_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.10804146537842194,
+          0.0
+        ],
+        "delta_auprc_95ci": [
+          -0.07954847470379281,
+          0.0012338076993249555
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__densenet121_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.07385032894736836,
+          0.001587941628264202
+        ],
+        "delta_auprc_95ci": [
+          -0.06595613171156892,
+          0.006570050328999484
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__densenet121_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09692946708463936,
+          0.07744540942928023
+        ],
+        "delta_auprc_95ci": [
+          -0.06459659334438927,
+          0.08724863094147076
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__densenet121_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.096923076923077,
+          0.006173798021624127
+        ],
+        "delta_auprc_95ci": [
+          -0.08453110203546489,
+          0.005721911929311958
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__cnn_transformer_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.038580246913580196,
+          0.06462037037037036
+        ],
+        "delta_auprc_95ci": [
+          -0.040727542347468386,
+          0.04500494343594912
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.018462962962962924,
+          0.07301587301587298
+        ],
+        "delta_auprc_95ci": [
+          -0.0026471460415538298,
+          0.11438507372494794
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.03809523809523807,
+          0.0791968599033817
+        ],
+        "delta_auprc_95ci": [
+          -0.031644453844651255,
+          0.05712227731995438
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__mobilenetv3_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.04157142857142866,
+          0.056426332288401326
+        ],
+        "delta_auprc_95ci": [
+          -0.01344730159753436,
+          0.05976749574021046
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__efficientnet_b0_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.10339639208173693,
+          0.025806451612903184
+        ],
+        "delta_auprc_95ci": [
+          -0.04501477183193693,
+          0.07379899509172802
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__efficientnet_b0_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.0663580246913581,
+          0.048387096774193394
+        ],
+        "delta_auprc_95ci": [
+          -0.02866434757329642,
+          0.11490531876846838
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__efficientnet_b0_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09717868338558,
+          0.0
+        ],
+        "delta_auprc_95ci": [
+          -0.06355356568489746,
+          0.004543347802465229
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__densenet121_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.06827838827838814,
+          0.0015873015873015845
+        ],
+        "delta_auprc_95ci": [
+          -0.04715917537848482,
+          0.011317541851090645
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__densenet121_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.08709677419354833,
+          0.07098765432098764
+        ],
+        "delta_auprc_95ci": [
+          -0.048812348373391753,
+          0.0896760023252597
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__densenet121_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.08769230769230763,
+          0.00465948032477271
+        ],
+        "delta_auprc_95ci": [
+          -0.06696363971412896,
+          0.0057600486085203064
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__cnn_transformer_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.026317832625040942,
+          0.0570987654320988
+        ],
+        "delta_auprc_95ci": [
+          -0.014417899841622239,
+          0.03983552606779325
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.018521394064872188,
+          0.07561829922027301
+        ],
+        "delta_auprc_95ci": [
+          -0.005896390263516132,
+          0.12969605134150858
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.026153846153846083,
+          0.07236842105263164
+        ],
+        "delta_auprc_95ci": [
+          -0.012156405341925566,
+          0.05349216760970278
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__efficientnet_b0_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.103400645711501,
+          0.01346801346801341
+        ],
+        "delta_auprc_95ci": [
+          -0.06700599844339677,
+          0.04918910655091815
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__efficientnet_b0_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.06774481566820277,
+          0.03492063492063491
+        ],
+        "delta_auprc_95ci": [
+          -0.050284712402443955,
+          0.08994364883698862
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__efficientnet_b0_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09723731884057969,
+          -0.009230769230769265
+        ],
+        "delta_auprc_95ci": [
+          -0.09915653874588594,
+          -0.005121205194149435
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__densenet121_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.08155745341614898,
+          0.011111111111111072
+        ],
+        "delta_auprc_95ci": [
+          -0.08637748133105234,
+          0.0027753026689987218
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__densenet121_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.08074534161490676,
+          0.05092744883040924
+        ],
+        "delta_auprc_95ci": [
+          -0.07285934857799173,
+          0.06457064800863441
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__densenet121_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09230769230769231,
+          0.0015438145826076883
+        ],
+        "delta_auprc_95ci": [
+          -0.10093651222868637,
+          -0.0010727422760045205
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__cnn_transformer_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.037281127410918775,
+          0.04940206664344585
+        ],
+        "delta_auprc_95ci": [
+          -0.05035920267964866,
+          0.024858227892646027
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.032895252433591864,
+          0.06744066295546569
+        ],
+        "delta_auprc_95ci": [
+          -0.021189488204210957,
+          0.10411525745806026
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.036925925925926056,
+          0.06615384615384601
+        ],
+        "delta_auprc_95ci": [
+          -0.046916897217899066,
+          0.03600674663460334
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__efficientnet_b0_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.0015527950310558758,
+          0.0707741935483871
+        ],
+        "delta_auprc_95ci": [
+          -0.0007628935148401322,
+          0.0666939193520458
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__efficientnet_b0_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.045454545454545414,
+          0.022591786926994956
+        ],
+        "delta_auprc_95ci": [
+          -0.09706301658251816,
+          0.008379753249799017
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__densenet121_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.0370515499825843,
+          0.053977743271221616
+        ],
+        "delta_auprc_95ci": [
+          -0.08713585594257894,
+          0.025001015494967232
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__densenet121_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.0357142857142857,
+          0.09206959706959693
+        ],
+        "delta_auprc_95ci": [
+          -0.0773723266599224,
+          0.09277893113260538
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__densenet121_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.05487154386002973,
+          0.04166666666666663
+        ],
+        "delta_auprc_95ci": [
+          -0.11645634766291416,
+          0.02412221929668442
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__cnn_transformer_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.019071428571428614,
+          0.11338068790280177
+        ],
+        "delta_auprc_95ci": [
+          -0.06980725067116078,
+          0.06377376050475626
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.001552795031055984,
+          0.12226739714558287
+        ],
+        "delta_auprc_95ci": [
+          -0.0020618684118881596,
+          0.10679978540654506
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.013888888888888732,
+          0.12380952380952381
+        ],
+        "delta_auprc_95ci": [
+          -0.06011776081344259,
+          0.06817429316917804
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__efficientnet_b0_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.08308333333333341,
+          0.0
+        ],
+        "delta_auprc_95ci": [
+          -0.1384823846842345,
+          -0.0005098366322046705
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__densenet121_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.07099867724867734,
+          0.030648263027295265
+        ],
+        "delta_auprc_95ci": [
+          -0.12843287609643697,
+          0.01340779114903132
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__densenet121_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.07993730407523514,
+          0.07538461538461538
+        ],
+        "delta_auprc_95ci": [
+          -0.11720566468095477,
+          0.08001062626779604
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__densenet121_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09413580246913589,
+          0.020376175548589285
+        ],
+        "delta_auprc_95ci": [
+          -0.15855335838654094,
+          0.013568784222272704
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__cnn_transformer_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.043209876543209846,
+          0.07993887147335425
+        ],
+        "delta_auprc_95ci": [
+          -0.1119471185316912,
+          0.04979244010786867
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.009653132395067968,
+          0.08154475308641974
+        ],
+        "delta_auprc_95ci": [
+          -0.03177953352656838,
+          0.07514685410545638
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.029790018410708167,
+          0.08798428362573082
+        ],
+        "delta_auprc_95ci": [
+          -0.09861034251821214,
+          0.04865408893974377
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__densenet121_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.01151994174198121,
+          0.051251502704868675
+        ],
+        "delta_auprc_95ci": [
+          -0.013363821938629731,
+          0.03886597442103443
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__densenet121_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.018470219435736634,
+          0.09473151673011407
+        ],
+        "delta_auprc_95ci": [
+          -0.010682643953091566,
+          0.10703057944345284
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__densenet121_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.027692307692307683,
+          0.03692741935483882
+        ],
+        "delta_auprc_95ci": [
+          -0.03637669408737096,
+          0.026687052225261514
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__cnn_transformer_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.006347216002388395,
+          0.10714594661393953
+        ],
+        "delta_auprc_95ci": [
+          -0.0015391212619693753,
+          0.07970589181729362
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.016923076923076926,
+          0.12679005261979398
+        ],
+        "delta_auprc_95ci": [
+          0.0092482583850027,
+          0.16313464298308417
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.007716049382716081,
+          0.12153846153846148
+        ],
+        "delta_auprc_95ci": [
+          0.0018257480695762305,
+          0.09053186911326047
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__densenet121_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.04658385093167694,
+          0.08797662180814353
+        ],
+        "delta_auprc_95ci": [
+          -0.025711872439502757,
+          0.10032378616293934
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__densenet121_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.040752351097178674,
+          0.015434495054060325
+        ],
+        "delta_auprc_95ci": [
+          -0.048103444085573335,
+          0.013781794293576786
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__cnn_transformer_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.004761904761904745,
+          0.09413580246913589
+        ],
+        "delta_auprc_95ci": [
+          -0.010175143744862142,
+          0.06454236280738047
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.006153846153846176,
+          0.10153846153846147
+        ],
+        "delta_auprc_95ci": [
+          0.004170879142948575,
+          0.1521627047786947
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.006351766513057027,
+          0.10967843057943175
+        ],
+        "delta_auprc_95ci": [
+          -0.005435501055644465,
+          0.07789310157078508
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed42__vs__densenet121_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09541670071918933,
+          0.026153846153846087
+        ],
+        "delta_auprc_95ci": [
+          -0.11314052418829189,
+          0.012738064349367513
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed42__vs__cnn_transformer_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.05591439591264275,
+          0.09692946708463943
+        ],
+        "delta_auprc_95ci": [
+          -0.07917457012938325,
+          0.05601262486001622
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed42__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.05538888888888887,
+          0.12070009545400318
+        ],
+        "delta_auprc_95ci": [
+          -0.06283991336151143,
+          0.1442622131517869
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed42__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.050003918495297846,
+          0.10466203703703694
+        ],
+        "delta_auprc_95ci": [
+          -0.07280911974136212,
+          0.06700600504816649
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed2026__vs__cnn_transformer_seed17": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.0030864197530864335,
+          0.10501567398119116
+        ],
+        "delta_auprc_95ci": [
+          0.002132847800505053,
+          0.07720489552936788
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed2026__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.01009042033235577,
+          0.1193600981767181
+        ],
+        "delta_auprc_95ci": [
+          0.004738266931097299,
+          0.18094045899011474
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed2026__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.0031335868261154697,
+          0.11802365026278064
+        ],
+        "delta_auprc_95ci": [
+          0.0006089439464022795,
+          0.09222771748881704
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "cnn_transformer_seed17__vs__cnn_transformer_seed42": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.04477062289562298,
+          0.0723076923076924
+        ],
+        "delta_auprc_95ci": [
+          -0.025703226165148266,
+          0.13074956629127135
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "cnn_transformer_seed17__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.02699500768049167,
+          0.04678038729901906
+        ],
+        "delta_auprc_95ci": [
+          -0.02314835582470956,
+          0.03798101345511649
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "cnn_transformer_seed42__vs__cnn_transformer_seed2026": {
+      "n_paired": 51,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.060194530710835,
+          0.05384920634920636
+        ],
+        "delta_auprc_95ci": [
+          -0.12029702695393327,
+          0.02276298636372291
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    }
+  },
+  "Montgomery_repeated_external": {
+    "mobilenetv3_seed17__vs__mobilenetv3_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.041524141385944145,
+          0.06182196326593604
+        ],
+        "delta_auprc_95ci": [
+          -0.10198523078283621,
+          0.037360005158104136
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__mobilenetv3_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.0023082366029431116,
+          0.09748102019737476
+        ],
+        "delta_auprc_95ci": [
+          -0.017925004506928143,
+          0.10475131135692352
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__efficientnet_b0_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.0422226765270569,
+          0.1309743700592884
+        ],
+        "delta_auprc_95ci": [
+          -0.0509406942933535,
+          0.1391349415631422
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__efficientnet_b0_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.07950814620590732,
+          0.09135037878787866
+        ],
+        "delta_auprc_95ci": [
+          -0.08042425969410329,
+          0.13392485790965772
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__efficientnet_b0_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.022835682336061945,
+          0.17169226733246482
+        ],
+        "delta_auprc_95ci": [
+          -0.014190776701449881,
+          0.20130737762254566
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__densenet121_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.12238180008305437,
+          0.035481350727890486
+        ],
+        "delta_auprc_95ci": [
+          -0.18151033076076342,
+          0.011295084493298213
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__densenet121_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.0443112593498274,
+          0.150289066303504
+        ],
+        "delta_auprc_95ci": [
+          -0.013962878660151746,
+          0.20345247014020493
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__densenet121_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.018706228088955373,
+          0.16636363636363638
+        ],
+        "delta_auprc_95ci": [
+          -0.00762816104377598,
+          0.21282837140110014
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__cnn_transformer_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.03454142433572808,
+          0.07191428957930031
+        ],
+        "delta_auprc_95ci": [
+          -0.0754511623368931,
+          0.07511450469490334
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.04608874329958306,
+          0.0831986168593311
+        ],
+        "delta_auprc_95ci": [
+          -0.05688940849838967,
+          0.14101847226432274
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed17__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09000922451532226,
+          0.0636671537417804
+        ],
+        "delta_auprc_95ci": [
+          -0.1110018638954002,
+          0.11068619272655401
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__mobilenetv3_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.027195497995683098,
+          0.09459915461235874
+        ],
+        "delta_auprc_95ci": [
+          -0.006991907014977999,
+          0.1570451788143567
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__efficientnet_b0_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.06372535052012657,
+          0.1216216216216216
+        ],
+        "delta_auprc_95ci": [
+          -0.03073997526062406,
+          0.18905541155366778
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__efficientnet_b0_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09015660259510003,
+          0.07716356233586871
+        ],
+        "delta_auprc_95ci": [
+          -0.04567671976620045,
+          0.16326496900828594
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__efficientnet_b0_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.04008086170604757,
+          0.16445531509307018
+        ],
+        "delta_auprc_95ci": [
+          0.006616584675273327,
+          0.24228173673588188
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__densenet121_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.14525168053777193,
+          0.03401769568586919
+        ],
+        "delta_auprc_95ci": [
+          -0.14205948116283584,
+          0.03487110115407235
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__densenet121_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.06400509821562461,
+          0.14391252955082734
+        ],
+        "delta_auprc_95ci": [
+          0.007691144971589346,
+          0.24243103793517543
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__densenet121_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.04103826875267354,
+          0.15918742655699147
+        ],
+        "delta_auprc_95ci": [
+          0.018318090692186234,
+          0.24437358278479254
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__cnn_transformer_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.06035714285714285,
+          0.06906262460127581
+        ],
+        "delta_auprc_95ci": [
+          -0.04715565477620801,
+          0.11606826789052327
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.05999584391384569,
+          0.06334159159159157
+        ],
+        "delta_auprc_95ci": [
+          -0.02320355718305546,
+          0.17072736863194518
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed42__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.10433766660552692,
+          0.045056625774710694
+        ],
+        "delta_auprc_95ci": [
+          -0.07304561460024005,
+          0.1311662463736928
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__efficientnet_b0_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09185055025062305,
+          0.08079478895805407
+        ],
+        "delta_auprc_95ci": [
+          -0.10344445685789258,
+          0.10966554977902361
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__efficientnet_b0_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.12992888064316646,
+          0.0511286419398121
+        ],
+        "delta_auprc_95ci": [
+          -0.12550456854442826,
+          0.1001076692886423
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__efficientnet_b0_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.07030797773654918,
+          0.12651269973511053
+        ],
+        "delta_auprc_95ci": [
+          -0.06384283024908144,
+          0.16530707274107503
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__densenet121_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.16946999913232716,
+          -0.014128312374570398
+        ],
+        "delta_auprc_95ci": [
+          -0.220970641779121,
+          -0.029111206211639352
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__densenet121_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09505441938971773,
+          0.10826000530082154
+        ],
+        "delta_auprc_95ci": [
+          -0.06448165790013377,
+          0.17082738833120875
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__densenet121_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.060594067371456437,
+          0.11536011619917035
+        ],
+        "delta_auprc_95ci": [
+          -0.04613122578468383,
+          0.17056424583527674
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__cnn_transformer_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.07981531861480626,
+          0.01636745836745834
+        ],
+        "delta_auprc_95ci": [
+          -0.11408875108718368,
+          0.01995606296624065
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.08719282738824509,
+          0.02263521949237411
+        ],
+        "delta_auprc_95ci": [
+          -0.0917913146873672,
+          0.08035721089212379
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "mobilenetv3_seed2026__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.12329999388761852,
+          -0.0032751301714826855
+        ],
+        "delta_auprc_95ci": [
+          -0.13500867098738617,
+          0.04524875430646499
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__efficientnet_b0_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.1101168083412367,
+          0.04053470933828065
+        ],
+        "delta_auprc_95ci": [
+          -0.11699721387759798,
+          0.07846520560476905
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__efficientnet_b0_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.019944444444444556,
+          0.0842212212647523
+        ],
+        "delta_auprc_95ci": [
+          -0.015117340077190665,
+          0.1129323860485278
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__densenet121_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.16409561507195894,
+          -0.009784271725826382
+        ],
+        "delta_auprc_95ci": [
+          -0.23775257770244249,
+          -0.026619576647659855
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__densenet121_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.0567404317350039,
+          0.08547561622051396
+        ],
+        "delta_auprc_95ci": [
+          -0.05200371492763457,
+          0.15173156174648295
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__densenet121_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.0564440718470552,
+          0.1203164582092515
+        ],
+        "delta_auprc_95ci": [
+          -0.04579103600994127,
+          0.16356078198438437
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__cnn_transformer_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.10949305727150435,
+          0.05390208818380352
+        ],
+        "delta_auprc_95ci": [
+          -0.14102744193356712,
+          0.04994380602107058
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.11909853948666645,
+          0.06681973479326765
+        ],
+        "delta_auprc_95ci": [
+          -0.1257191428090212,
+          0.12412620007442253
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed17__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.1493013896532747,
+          0.035442938471527026
+        ],
+        "delta_auprc_95ci": [
+          -0.17235141904408344,
+          0.08829767919647967
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__efficientnet_b0_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.013817471317471363,
+          0.14101513756517395
+        ],
+        "delta_auprc_95ci": [
+          -0.03414583714237307,
+          0.16387932902134114
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__densenet121_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.1320712518773744,
+          0.025510964634300984
+        ],
+        "delta_auprc_95ci": [
+          -0.20883445340195042,
+          -0.014369397583155152
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__densenet121_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.031629938455429704,
+          0.1261273156959777
+        ],
+        "delta_auprc_95ci": [
+          -0.03705272717407889,
+          0.1774721829373717
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__densenet121_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.02206054693111749,
+          0.15422635400313947
+        ],
+        "delta_auprc_95ci": [
+          -0.02999016606417896,
+          0.1807929715157558
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__cnn_transformer_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.07746549095140656,
+          0.09157673588578845
+        ],
+        "delta_auprc_95ci": [
+          -0.1375421942542058,
+          0.0832799679169827
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.07734075448361154,
+          0.0950747831408653
+        ],
+        "delta_auprc_95ci": [
+          -0.10636804353792004,
+          0.1341591224318221
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed42__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.11420580717145136,
+          0.0699805132136887
+        ],
+        "delta_auprc_95ci": [
+          -0.16428422822213434,
+          0.10147476526662333
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__densenet121_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.20000861079219284,
+          -0.0360843034030377
+        ],
+        "delta_auprc_95ci": [
+          -0.28424522637819283,
+          -0.07358728177548676
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__densenet121_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09350295524979535,
+          0.05504787024821871
+        ],
+        "delta_auprc_95ci": [
+          -0.09950398995218164,
+          0.10404746475861847
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__densenet121_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09758734402852057,
+          0.09480086399108113
+        ],
+        "delta_auprc_95ci": [
+          -0.10467994074544902,
+          0.122431487499283
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__cnn_transformer_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.1554527157951833,
+          0.04036965351336015
+        ],
+        "delta_auprc_95ci": [
+          -0.2100506113817593,
+          0.020511152565651763
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.16023020243970942,
+          0.042889318749707014
+        ],
+        "delta_auprc_95ci": [
+          -0.17502475752665986,
+          0.07579517250583644
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "efficientnet_b0_seed2026__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.1882964873229244,
+          0.015580211624291518
+        ],
+        "delta_auprc_95ci": [
+          -0.23097162639939917,
+          0.04904537491705914
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__densenet121_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.02156282527358151,
+          0.17068758767365036
+        ],
+        "delta_auprc_95ci": [
+          0.07845439493154063,
+          0.2719346623879231
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__densenet121_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          0.050454152249135034,
+          0.19148457970782973
+        ],
+        "delta_auprc_95ci": [
+          0.09241277802690355,
+          0.2863841168504197
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__cnn_transformer_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.012724657495229077,
+          0.13573838358872967
+        ],
+        "delta_auprc_95ci": [
+          -0.009200482509801905,
+          0.18001860288762558
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.01626705162609414,
+          0.14107008597813234
+        ],
+        "delta_auprc_95ci": [
+          0.02021589945650429,
+          0.23517352131044236
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed17__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.04519139273168626,
+          0.10892123415371188
+        ],
+        "delta_auprc_95ci": [
+          -0.02441868762218745,
+          0.1909406228601162
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed42__vs__densenet121_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.05865851449275364,
+          0.10505590978302251
+        ],
+        "delta_auprc_95ci": [
+          -0.09454325891577763,
+          0.11424639167029456
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed42__vs__cnn_transformer_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.13939297776003046,
+          0.06124904187026916
+        ],
+        "delta_auprc_95ci": [
+          -0.21880443976468164,
+          0.028280165499950112
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed42__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.14295711733174504,
+          0.06582552317078935
+        ],
+        "delta_auprc_95ci": [
+          -0.17927042514301694,
+          0.07710313450915379
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed42__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.17187497443700053,
+          0.03682215541165586
+        ],
+        "delta_auprc_95ci": [
+          -0.22717122311087043,
+          0.04442100815118943
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed2026__vs__cnn_transformer_seed17": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.14782097435247407,
+          0.027002640845070383
+        ],
+        "delta_auprc_95ci": [
+          -0.21182533289030378,
+          0.003887072309481891
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed2026__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.1397768779911638,
+          0.0244270395290158
+        ],
+        "delta_auprc_95ci": [
+          -0.1690058397990114,
+          0.04590611391356123
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "densenet121_seed2026__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.17452933512327018,
+          -0.00604113316261229
+        ],
+        "delta_auprc_95ci": [
+          -0.23222864654871397,
+          0.01767944731235477
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "cnn_transformer_seed17__vs__cnn_transformer_seed42": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.056287979158310096,
+          0.05826281849187466
+        ],
+        "delta_auprc_95ci": [
+          -0.0504345696431764,
+          0.12457563940225551
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "cnn_transformer_seed17__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.09349623759787352,
+          0.03373720190230184
+        ],
+        "delta_auprc_95ci": [
+          -0.09770900154202201,
+          0.09807582145550463
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    },
+    "cnn_transformer_seed42__vs__cnn_transformer_seed2026": {
+      "n_paired": 119,
+      "paired_bootstrap": {
+        "delta_definition": "model_1 minus model_2; same bootstrap image indices",
+        "delta_auroc_95ci": [
+          -0.08601784729335762,
+          0.018486495388669137
+        ],
+        "delta_auprc_95ci": [
+          -0.12381810943539194,
+          0.03823493417714421
+        ],
+        "bootstrap_resamples": 2000,
+        "unit": "image",
+        "warning": "Paired image bootstrap; not patient-clustered."
+      }
+    }
+  }
+}

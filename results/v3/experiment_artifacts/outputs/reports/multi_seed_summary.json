@@ -1,0 +1,66 @@
+{
+  "seeds": [
+    17,
+    42,
+    2026
+  ],
+  "validation_metrics_by_architecture": {
+    "mobilenetv3": {
+      "17": {
+        "validation_auroc": 0.9500805152979067,
+        "validation_auprc": 0.9684036327117205
+      },
+      "42": {
+        "validation_auroc": 0.9066022544283413,
+        "validation_auprc": 0.9381629904776225
+      },
+      "2026": {
+        "validation_auroc": 0.9259259259259259,
+        "validation_auprc": 0.9502296662427381
+      }
+    },
+    "efficientnet_b0": {
+      "17": {
+        "validation_auroc": 0.9484702093397746,
+        "validation_auprc": 0.9691702396305977
+      },
+      "42": {
+        "validation_auroc": 0.9500805152979066,
+        "validation_auprc": 0.9659818606887134
+      },
+      "2026": {
+        "validation_auroc": 0.9597423510466989,
+        "validation_auprc": 0.9730190245204668
+      }
+    },
+    "densenet121": {
+      "17": {
+        "validation_auroc": 0.9726247987117552,
+        "validation_auprc": 0.9820290867545016
+      },
+      "42": {
+        "validation_auroc": 0.9677938808373591,
+        "validation_auprc": 0.9755931751953806
+      },
+      "2026": {
+        "validation_auroc": 0.9677938808373592,
+        "validation_auprc": 0.9773700591347649
+      }
+    },
+    "cnn_transformer": {
+      "17": {
+        "validation_auroc": 0.8888888888888888,
+        "validation_auprc": 0.9255595957266003
+      },
+      "42": {
+        "validation_auroc": 0.9114331723027376,
+        "validation_auprc": 0.9382626521084745
+      },
+      "2026": {
+        "validation_auroc": 0.895330112721417,
+        "validation_auprc": 0.9278892356101387
+      }
+    }
+  },
+  "note": "Report mean and SD across seeds; test cohorts were evaluated after model selection and never used for tuning."
+}

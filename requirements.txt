@@ -1,0 +1,12 @@
+# Versions printed by the Kaggle notebook console (Python 3.13.16): only torch and torchvision were recorded.
+# All other packages are unpinned because their versions were not recorded in the exported outputs; pin them from your own environment.
+torch==2.11.0
+torchvision==0.26.0
+numpy
+pandas
+scikit-learn
+scipy
+Pillow
+pydicom
+matplotlib
+tqdm
