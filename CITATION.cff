@@ -3,6 +3,7 @@ message: "If you use this repository, please cite it as below."
 title: "TB-CXR-MultiDataset-Evaluation: code and results for a multi-dataset comparative evaluation of deep learning architectures for tuberculosis-labelled chest X-ray classification"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25609804"
 date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/Neeraj15075336256/TB-CXR-MultiDataset-Evaluation"

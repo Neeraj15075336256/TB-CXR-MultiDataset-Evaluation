@@ -1,5 +1,7 @@
 # TB-CXR-MultiDataset-Evaluation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25609804.svg)](https://doi.org/10.5281/zenodo.25609804)
+
 Code and results for **"A Multi-Dataset Comparative Evaluation of Deep Learning Architectures for Tuberculosis-Labelled Chest X-ray Classification"** (Choudhary N., Kulkarni S.A.; Department of Computer Engineering and Technology, Dr. Vishwanath Karad MIT-World Peace University, Pune, India). Corresponding author: neeraj.choudhary@mitwpu.edu.in. ORCID: https://orcid.org/0009-0008-9470-0281
 
 Labels are **dataset-defined** (TB-labelled / non-TB-labelled). This study did not independently verify microbiological confirmation of tuberculosis. This is research code, not a clinical tool.
@@ -54,7 +56,12 @@ Terms of use for all datasets are in `DATA_ACCESS.md`.
 
 ## Citation
 
-See `CITATION.cff`. Archive DOI: **TODO after the Zenodo release (add here and in the manuscript)**.
+If you use this repository in your research, please cite:
+
+Choudhary, N. (2026). TB-CXR Multi-Dataset Evaluation (Version 1.0.0).
+Zenodo. https://doi.org/10.5281/zenodo.25609804
+
+Machine-readable citation metadata is in `CITATION.cff`.
 
 ## License
 
